@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>图标/放大</title>
+    <g id="影像预览页2.0" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="预览页-图片-三种编辑状态合并1" transform="translate(-1099.000000, -52.000000)" stroke="#8F9DCA">
+            <g id="Group-12" transform="translate(1099.000000, 52.000000)">
+                <circle id="Oval" cx="7" cy="7" r="6.5"></circle>
+                <line x1="4.5" y1="7" x2="9.5" y2="7" id="Line" stroke-linecap="square"></line>
+                <line x1="12" y1="12" x2="14.5" y2="14.5" id="Line" stroke-linecap="square"></line>
+                <line x1="7" y1="4.5" x2="7" y2="9.5" id="Path" stroke-linecap="square"></line>
+            </g>
+        </g>
+    </g>
+</svg>

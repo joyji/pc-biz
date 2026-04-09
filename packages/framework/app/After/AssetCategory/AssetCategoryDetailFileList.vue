@@ -1,0 +1,33 @@
+<template>
+    <component :is="render"></component>
+</template>
+<script lang="jsx" setup>
+
+const _this = getCurrentInstance().proxy;
+
+const props = defineProps(["data", "param"]);
+
+const formReady = async (voList) => {
+    _this.voList = voList;
+};
+
+const dataReady = (voList) => {
+    _this.voList = voList;
+
+};
+
+const render = () => {
+    return (
+        <DataTable
+            dataFormId="assetcategory-AssetCategoryDetailFileList"
+            formReady={formReady}
+            dataReady={dataReady}
+            contextPath="after"
+            pageSize={10}
+            params={{ applyId: props.param.applyId }}
+        />
+    );
+};
+defineExpose({
+});
+</script>

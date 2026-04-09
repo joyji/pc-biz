@@ -1,0 +1,783 @@
+@prefix: ro;
+@themeColor-one: #333333;
+@themeColor-two: #003399;
+@themeColor-three: #3256E8;
+@themeColor-four: #00A1E9;
+@themeColor-five: #016937;
+@themeColor-six: #30A486;
+@themeColor-seven: #EDA617;
+@themeColor-eight: #F05A23;
+@themeColor-nine: #C8161E;
+@themeColor-default: #00A1E9;
+@font-size-default: 14px;
+@font-size-small: 12px;
+@font-size-large: @font-size-default + 2px;
+@tableCellPadding: 5px;
+@tableHeadFontSize: 15px;
+@font-size-text: 14px;
+@menuHeight: 35px;
+@formItemBottom: 0;
+@inputHeightBase: 32px;
+@legendBottom: 5px;
+@layoutSize: 'medium'; //small 30px   medium 36px
+@scrollbar-thumb-color: #C0C0C0;
+
+.ro-diff-bg{
+  background-color: var(--theme-color);
+  &:hover {
+    background-color: var(--theme-color-5);
+  }
+}
+
+.ant-form-item-control-input {
+  align-items: end;
+  min-height: 22px;
+}
+
+.ant-form-item-control-input+div {
+  width: 300px;
+}
+
+.ant-collapse-content>.ant-collapse-content-box {
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+
+.ant-collapse-header {
+  line-height: 10px !important;
+
+  i {
+    line-height: 35px !important;
+  }
+}
+
+.ant-radio-wrapper {
+  margin-right: 4px;
+}
+
+.ant-modal-close-x {
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+}
+
+.ant-checkbox-wrapper {
+  display: inline-flex !important;
+}
+
+.ant-modal-content {
+  // min-width: 590px;
+}
+
+.ant-spin-nested-loading {
+  height: inherit;
+}
+
+.ant-spin-container {
+  overflow: unset;
+  height: inherit;
+}
+
+.ant-form-item-label {
+  min-width: 100px;
+  width: 100px;
+}
+
+.ant-form-item-label label:after {
+  display: none;
+}
+
+.ant-tabs-bar {
+  margin: 0 0 5px 0;
+}
+
+.ant-calendar-picker-icon {
+  right: 12px;
+}
+
+.ant-table {
+  margin: 0 5px;
+}
+
+.ant-table .ant-select-selection__rendered {
+  line-height: 24px;
+}
+
+//.ant-table-small > .ant-table-content > .ant-table-header > table > .ant-table-thead > tr > th, .ant-table-small > .ant-table-content > .ant-table-body > table > .ant-table-thead > tr > th, .ant-table-small > .ant-table-content > .ant-table-header > table > .ant-table-tbody > tr > td, .ant-table-small > .ant-table-content > .ant-table-body > table > .ant-table-tbody > tr > td{
+//  padding: @tableCellPadding !important;
+//}
+td {
+  padding: @tableCellPadding !important;
+}
+
+form .ant-select:only-child,
+form .ant-cascader-picker:only-child {
+  top: 0;
+}
+
+.ant-table-thead>tr {
+  height: 35px;
+}
+
+.ant-table-thead>tr>th {
+  font-weight: 700;
+  font-size: @tableHeadFontSize;
+  color: #555;
+}
+
+.ant-table-small>.ant-table-content>.ant-table-header>table,
+.ant-table-small>.ant-table-content>.ant-table-body>table,
+.ant-table-small>.ant-table-content>.ant-table-scroll>.ant-table-header>table,
+.ant-table-small>.ant-table-content>.ant-table-scroll>.ant-table-body>table,
+.ant-table-small>.ant-table-content>.ant-table-fixed-left>.ant-table-header>table,
+.ant-table-small>.ant-table-content>.ant-table-fixed-right>.ant-table-header>table,
+.ant-table-small>.ant-table-content>.ant-table-fixed-left>.ant-table-body-outer>.ant-table-body-inner>table,
+.ant-table-small>.ant-table-content>.ant-table-fixed-right>.ant-table-body-outer>.ant-table-body-inner>table {
+  padding: 0;
+}
+
+.ant-btn>.anticon+span,
+.ant-btn>span+.anticon {
+  margin-left: 2px;
+}
+
+.ant-tabs-bar {
+  background: #ffffff !important;
+}
+
+.ant-collapse-content {
+  overflow: visible !important;
+}
+
+.ant-input {
+  line-height: 100%;
+}
+
+.empty {
+  .@{prefix}-data-table-common {
+    background-color: white;
+  }
+}
+
+
+
+
+::-webkit-scrollbar-thumb {
+  border-style: dashed;
+  background-color: #C0C0C0 !important;
+  border-color: transparent;
+  border-width: 1px;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #ABABAB !important;
+  border-color: transparent;
+}
+
+//Popconfirm样式调整
+.ant-popover-inner-content {
+  padding: 12px 7px;
+
+  .ant-popover-buttons {
+    display: flex;
+    justify-content: space-between;
+
+    button {
+      margin: 0px;
+      width: 48%
+    }
+  }
+}
+
+//notify样式调整
+.ant-notification-notice {
+  width: 312px;
+  padding: 14px 23px;
+  border-radius: 4px !important;
+
+  .ant-notification-notice-message {
+    margin-left: 37px;
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.65);
+  }
+
+  .ant-notification-notice-description {
+    margin-left: 37px;
+    margin-top: 5px;
+    margin-right: 12px;
+    font-size: 12px;
+    color: rgba(0, 0, 0, 0.65);
+  }
+}
+
+.ant-message-notice-content {
+  border-radius: 4px;
+}
+
+//reading模式表单框通用配置 --- 报表金额值靠左对齐
+.fnastat-btn-bar {
+  .@{prefix}-under-line-true {
+    padding: 4px 11px;
+    width: 100%;
+    height: 100%;
+    text-align: left;
+  }
+}
+
+
+.mixin('small') {
+  .@{prefix}-basicInfo .ant-form-item-label label {
+    height: 36px;
+  }
+
+  .@{prefix}-under-line-true {
+    font-size: 12px !important;
+    font-family:  "Microsoft YaHei", "Segoe UI", Arial, "Pingfang SC", sans-serif;
+  }
+
+  // 基础组件 不涉及表单
+  .@{prefix}-input-small .ant-input-number-input-wrap input {
+    font-size: 12px;
+    height: 24px;
+  }
+
+  .@{prefix}-input-small {
+    font-size: 12px;
+    height: 24px;
+
+    input {
+      height: 24px;
+    }
+  }
+
+  .@{prefix}-datepicker-small {
+    height: 24px;
+    font-size: 12px;
+
+    & input {
+      font-size: 12px;
+    }
+  }
+
+  .@{prefix}-select-small {
+    font-size: 12px;
+    height: 24px;
+    min-height: 24px;
+    & input {
+      font-size: unset;
+    }
+
+    & .ant-select-selection-placeholder {
+      line-height: 24px !important;
+    }
+
+    & .ant-select {
+      height: 24px;
+      font-size: 12px;
+    }
+
+    & .ant-select-selector {
+      font-size: 12px;
+      height: 24px !important;
+    }
+  }
+
+  .ant-select-show-search.@{prefix}-select-small:not(.ant-select-customize-input) .ant-select-selector input {
+    height: 24px !important;
+  }
+
+  .@{prefix}-select-small:not(.ant-select-customize-input) .ant-select-selector .ant-select-selection-search-input {
+    height: 24px !important;
+  }
+
+  // 基础组件
+  .ant-switch {
+    height: 16px;
+  }
+
+  // embededitblock组件
+  .@{prefix}-embededitblock-input {
+    min-height: 24px;
+  }
+
+  .@{prefix}-embededitblock-ellipsis {
+    height: 24px;
+  }
+
+  // Card
+  .@{prefix}-card-container .ant-card-head {
+    height: 48px;
+    line-height: 48px;
+  }
+
+  .@{prefix}-card-container .ant-card-body .ant-card-head,
+  .ant-collapse-item .ant-collapse-content .ant-card-head {
+    min-height: 36px;
+    height: 36px !important;
+    line-height: 36px;
+  }
+
+  .@{prefix}-select-small .ant-select-selector .ant-select-selection-item {
+    line-height: 22px;
+    height: 24px;
+    color: rgba(0, 0, 0, 0.65);
+  }
+
+  & .ro-select-placeholder {
+    color: hsla(0, 0%, 0%, 0.25);
+  }
+
+  // 表单
+  .@{prefix}-basicInfo {
+    & .ant-form-item-control-input-content a {
+      line-height: 24px;
+    }
+
+    .@{prefix}-input-small {
+      line-height: 24px;
+
+      & .ant-input {
+        height: 24px;
+        font-size: 12px;
+      }
+    }
+
+    & .ant-form-item-control-input-content {
+      display: flex;
+      font-size: 12px !important;
+    }
+
+    & .ant-form-item-explain-connected {
+      position: relative;
+      white-space: nowrap;
+      transform: scale(0.8);
+      width: 300px;
+      right: 30px;
+      height: 0px;
+      bottom: 2px;
+    }
+
+    & .formItemlabel {
+      font-size: 14px;
+      font-family:  "Microsoft YaHei", "Segoe UI", Arial, "Pingfang SC", sans-serif;
+      text-align: left;
+    }
+
+    & .@{prefix}-item {
+      min-height: 36px;
+    }
+
+    & .ro-under-line-true {
+      line-height: 24px !important;
+    }
+
+    .@{prefix}-reading-itemArea {
+      & .ro-under-line-true {
+        position: relative;
+        bottom: 8px;
+      }
+    }
+
+    & .ro-info-item-container-rightMark2 {
+      line-height: 36px;
+    }
+  }
+
+
+
+  .@{prefix}-basicTable .ant-table-tbody {
+    &>tr>td {
+      height: 30px !important;
+      font-size: 12px;
+    }
+
+    & .ant-table-row-level-0 {
+      line-height: 1.15px;
+    }
+  }
+
+  .@{prefix}-basicTable .ant-table-tbody tr td .progress-container .progress-container-bar {
+    position: relative;
+    bottom: -12px;
+  }
+
+  .@{prefix}-mixedTable {
+    .@{prefix}-input-small .ant-input-number-input-wrap input {
+      height: 30px;
+    }
+
+    .@{prefix}-input-small {
+      height: 30px;
+    }
+  }
+}
+
+.mixin('medium') {
+  .@{prefix}-basicInfo .ant-form-item-label label {
+    height: 32px;
+  }
+
+  .@{prefix}-under-line-true {
+    font-size: 14px !important;
+    font-family:  "Microsoft YaHei", "Segoe UI", Arial, "Pingfang SC", sans-serif;
+  }
+
+  // 基础组件
+  .@{prefix}-input-medium .ant-input-number-input-wrap input {
+    height: 32px;
+    padding-top: 0;
+    font-size: 14px;
+  }
+
+  .@{prefix}-input-medium {
+    height: 32px;
+    line-height: 32px;
+    font-size: 14px;
+
+    input {
+      height: 25px;
+    }
+  }
+
+  .@{prefix}-datepicker-medium {
+    height: 32px;
+    font-size: 14px;
+
+    & input {
+      font-size: 14px;
+    }
+  }
+
+  .@{prefix}-select-medium {
+    min-height: 32px;
+    font-size: 14px;
+
+    & .ant-select-selection-placeholder {
+      line-height: 32px ;
+    }
+
+    & .ant-select {
+      height: 32px;
+      font-size: 14px;
+    }
+
+    & .ant-select-selector {
+      height: inherit;
+    }
+  }
+
+  .ant-select-show-search.@{prefix}-select-medium:not(.ant-select-customize-input) .ant-select-selector input {
+    height: 32px;
+  }
+
+  .@{prefix}-select-medium:not(.ant-select-customize-input) .ant-select-selector .ant-select-selection-search-input {
+    height: 32px;
+  }
+
+  // embededitblock组件
+  .@{prefix}-embededitblock-input {
+    min-height: 32px;
+  }
+
+  .@{prefix}-embededitblock-ellipsis {
+    height: 32px;
+  }
+
+  // Card
+  .@{prefix}-card-container .ant-card-head {
+    height: 54px;
+    line-height: 54px;
+  }
+
+  .@{prefix}-card-container .ant-card-body .ant-card-head,
+  .ant-collapse-item .ant-collapse-content .ant-card-head {
+    min-height: 48px;
+    height: 48px;
+    line-height: 48px;
+  }
+
+  .@{prefix}-select-medium .ant-select-selector .ant-select-selection-item {
+    line-height: 32px;
+    height: 32px;
+  }
+  .ant-select-selection-overflow-item{
+    height: 28px;
+  }
+  & .ant-select-multiple .ant-select-selector .ant-select-selection-item {
+    line-height: 25px;
+    height: 25px;
+    position: relative;
+    top: 0px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    color: rgba(0, 0, 0, 0.65);
+    background: #f8f8f8;
+  }
+
+  & .ro-select-placeholder {
+    color: hsla(0, 0%, 0%, 0.25);
+  }
+
+  // 表单
+  .@{prefix}-basicInfo {
+    & .ant-form-item-control-input-content a {
+      line-height: 32px;
+    }
+
+    & .ant-form-item-control-input-content {
+      display: flex;
+      font-size: 14px !important;
+      padding-top: 6px;
+      padding-bottom: 6px;
+    }
+
+    & .ant-form-item-explain-connected {
+      position: relative;
+      white-space: nowrap;
+      transform: scale(0.8);
+      width: 300px;
+      right: 30px;
+      height: 0px;
+      bottom: 7.5px;
+    }
+
+    & .formItemlabel {
+      font-size: 14px;
+      font-family:  "Microsoft YaHei", "Segoe UI", Arial, "Pingfang SC", sans-serif;
+      text-align: left;
+    }
+
+    & .@{prefix}-item {
+      min-height: 39px;
+    }
+
+    & .ro-under-line-true {
+      line-height: 32px !important;
+    }
+
+    .@{prefix}-reading-itemArea {
+      & .ro-under-line-true {
+        position: relative;
+        bottom: 6px;
+      }
+    }
+
+    & .ro-info-item-container-rightMark2 {
+      line-height: 39px;
+    }
+  }
+
+
+  .@{prefix}-basicTable .ant-table-tbody>tr>td {
+    height: 36px !important;
+    font-size: 14px;
+  }
+
+  .@{prefix}-basicTable .ant-table-filter-dropdown .ant-dropdown-menu-title-content .ant-radio {
+    margin-right: 6px;
+  }
+
+  .@{prefix}-mixedTable {
+    .@{prefix}-input-medium .ant-input-number-input-wrap input {
+      height: 36px;
+      font-size: 14px;
+    }
+
+    .@{prefix}-input-medium {
+      height: 36px;
+      font-size: 14px;
+    }
+  }
+  & .ant-table-thead > tr > th{
+    height: 38px !important
+  }
+}
+
+html #app,
+html .ant-modal-root .ant-modal-wrap .ant-modal .ant-modal-body ,
+html .ant-modal-root .ant-modal-wrap .ant-modal .ant-modal-content{
+  .mixin(@layoutSize);
+  & .ant-modal-header .ant-modal-title{
+    line-height: 34px;
+  }
+  & .ant-select-selector,
+  & .ant-select:not(.ant-select-customize-input) .ant-select-selector input {
+    cursor: default;
+  }
+
+  & .ant-checkbox-group-item {
+    margin-right: 4px;
+  }
+
+  & .ant-input-affix-wrapper:focus,
+  .ant-input-affix-wrapper-focused,
+  & .ant-btn {
+    box-shadow: none;
+  }
+  & .ant-table-pagination.ant-pagination{
+    margin: 12px 0px 0px 0px;
+    & li{
+      margin-left: 4px;
+    }
+    & .ant-pagination-item a,
+    & .ant-select-selection-item,
+    & .ant-pagination-options,
+    & .rc-virtual-list .ant-select-item-option
+    {
+      color: hsla(0, 0%, 0%, 0.45);
+    }
+    & .ant-pagination-item-active{
+      border-color: var(--primary);
+    }
+    & .ant-pagination-item-active a{
+      color: var(--primary);
+    }
+    & .ant-select-selector{
+      padding-left: 6px;
+      padding-right: 1px;
+    }
+    & .ant-select-arrow{
+      right: 4%;
+    }
+    & .ant-pagination-prev .ant-pagination-item-link,
+    & .ant-pagination-next .ant-pagination-item-link{
+      color: #999999;
+    }
+    & .ant-pagination-disabled .ant-pagination-item-link{
+      color: #C9C9C9;
+    }
+    & .ant-pagination-options-quick-jumper{
+      margin-left: 12px;
+      & input{
+        width: 36px;
+        margin: 0px 6px;
+        padding:0px 4px;
+      }
+    }
+
+  }
+
+
+  & .@{prefix}-readonly-input {
+    background: #F7F8FA;
+    // border: 1px solid #DCDCDC;
+    border-radius: 3px;
+    color: rgba(0, 0, 0, 0.5);
+
+    .ant-input-affix-wrapper{
+      background-color: transparent;
+      border: 1px solid #DCDCDC;
+
+
+
+    }
+    & input {
+      background-color: transparent;
+      color: rgba(0, 0, 0, 0.5);
+    }
+    & textarea {
+      background-color: transparent;
+      color: rgba(0, 0, 0, 0.5);
+      border-color:#DCDCDC;
+      border-top:unset;
+      border-left:unset;
+      border-right:unset;
+    }
+  }
+  & .ant-select-disabled {
+    .ant-select-selector{
+      color:rgba(0, 0, 0, 0.5) !important;
+      background: #F7F8FA;
+      .ant-select-selection-item{
+      color:rgba(0, 0, 0, 0.5) !important;
+
+      }
+    }
+  
+
+  }
+
+  & .ant-form-item {
+    margin-bottom: 8px;
+  }
+  
+  & .ant-input-affix-wrapper {
+    padding: 0 9px;
+  }
+  
+  & :where(.css-dev-only-do-not-override-byoitr).ant-input-affix-wrapper >input.ant-input{
+    padding: 9px;
+  }
+  & .ant-checkbox-wrapper-disabled{
+    cursor: text;
+  }
+  & .ant-radio-wrapper-disabled{
+    cursor: unset;
+    color: rgba(0, 0, 0, 0.5);
+  }
+  & .ant-input-disabled,& .ant-input[disabled] {
+    cursor: text;
+  }
+  & .ant-input-affix-wrapper-disabled, & .ant-input-affix-wrapper[disabled]{
+    cursor: text;
+  }
+}
+.ant-divider-horizontal.ant-divider-with-text {
+  margin: 14px 0;
+}
+
+.ant-divider-inner-text {
+  padding: 0 6px;
+}
+
+.ant-select-tree-treenode {
+  width: calc(100% - 24px)
+}
+
+
+
+.ant-input-group-addon {
+  width: 35px !important;
+  background: #f7f7f7 !important;
+}
+
+.invalid-option {
+  text-decoration:line-through;
+}
+// .ant-input-wrapper .ant-input-group{}
+
+//滚动条
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  //background: transparent;
+  -webkit-border-radius: 3em;
+  -moz-border-radius: 3em;
+  border-radius: 3em;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: @scrollbar-thumb-color;
+  -webkit-border-radius: 3em;
+  -moz-border-radius: 3em;
+  border-radius: 3em;
+  height: 6px;
+  cursor: pointer;
+}
+
+::-webkit-scrollbar-track-piece {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  cursor: pointer;
+}
+
+.ant-empty{
+  &:hover{
+    background-color: unset !important;
+  }
+}

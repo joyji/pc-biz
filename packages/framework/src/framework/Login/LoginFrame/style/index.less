@@ -1,0 +1,285 @@
+@import "../../../../style/index.less";
+
+.container {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  // max-width: 1920px;
+  // max-height: 1280px;
+  font-size: 12px;
+  overflow: hidden;
+  background: url("./background.png") no-repeat center 0;
+  background-size: 100% 100%;
+
+  .ant-input-affix-wrapper {
+    display: inline-flex !important;
+    padding: 4px 11px !important;
+    position: relative;
+    box-sizing: border-box;
+    display: inline-flex !important;
+    height: auto !important;
+    input {
+      height: 36px !important;
+    }
+  }
+
+  .loginFrame-button {
+    width: 100%;
+    height: 38px !important;
+    border-radius: 2px !important;
+    background-color: #3256E8;
+    border: none;
+
+    &:hover {
+      background: var(--theme-color-7)
+    }
+  }
+}
+
+.container-top {
+  position: relative;
+  width: 100%;
+  height: 12.5%;
+  // height: 50px;
+  // top:9.3%;
+}
+
+#top-Icon {
+  position: absolute;
+  width: 60px;
+  height: 16px;
+  bottom: 0px;
+  // top:62px;
+  // top:10.4%;
+  left: 7.5%;
+  background: url("./topLogo.png") no-repeat;
+  background-size: 60px 16px;
+}
+
+.container .topRight-Icon {
+  position: absolute;
+  width: 234px;
+  left: 76.5%;
+  bottom: 0px;
+  // top:43px;
+  // top:7%;
+  line-height: 24px;
+  display: flex;
+}
+
+.container .topRight-Icon .line {
+  width: 25.6%;
+  margin-top: 12px;
+  border-top: 1px solid #FFFFFF;
+}
+
+.container .topRight-Icon .settingIcon {
+  width: 10.2%;
+  height: 24px;
+  margin-left: 9.4%;
+  margin-right: 9.4%;
+  background: url("./setting.png") no-repeat;
+  background-size: 100% 24px;
+}
+
+.container .topRight-Icon .serviceIcon {
+  width: 10.2%;
+  height: 24px;
+  margin-left: 9.4%;
+  background: url("./service.png") no-repeat;
+  background-size: 100% 24px;
+}
+
+.container .container-box {
+  position: absolute;
+  width: 100%;
+  height: 72.4%;
+  z-index: 12;
+}
+
+.container .container-box .box-header {
+  position: absolute;
+  top: 29.5%;
+  left: 7.5%;
+  font-size: 36px;
+  color: #fff;
+}
+
+.loginFrame-form {
+  position: absolute;
+  width: 400px;
+  // height: 60.7%;
+  // height: 32.9%;
+  // top:157px;
+  top: 47.3%;
+  left: 7.5%;
+  z-index: 12;
+
+  &-user:focus-within {
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  &-password:focus-within {
+    background: rgba(255, 255, 255, 0.2);
+  }
+}
+
+.loginFrame-form .ant-form-item {
+  margin-bottom: 18px;
+}
+
+.loginFrame-form .ant-form-item-control-input {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  caret-color: #FFFFFF;
+  color: #fff;
+  font-size: 13px;
+}
+
+.loginFrame-form .ant-input-affix-wrapper {
+  padding: 4px 11px !important;
+}
+
+.loginFrame-form input {
+  height: 36px;
+  padding-left: 14px !important;
+  // background: rgba(255,255,255,0.2);
+  font-size: 13px;
+  color: #ffffff;
+
+  &::placeholder {
+    color: #b2bac8;
+  }
+}
+
+.loginFrame-form .ant-input-clear-icon {
+  color: #3256E8;
+}
+
+.loginFrame-user .customer-icon {
+  width: 22px;
+  height: 22px;
+  top: -1px;
+  margin-left: 19px;
+  background: url(./CustomerIcon.png) no-repeat;
+  z-index: 14;
+}
+
+.loginFrame-password .password-icon {
+  width: 22px;
+  height: 22px;
+  top: -1px;
+  margin-left: 19px;
+  background: url(./LoginPassword.png) no-repeat;
+  background-size: 22px;
+  z-index: 14;
+}
+
+.loginFrame-captcha .Verification-icon {
+  width: 22px;
+  height: 22px;
+  margin-top: 5px;
+  // margin-left: 19px;
+  background: url(./Verification.png) no-repeat;
+  background-size: 16px;
+  z-index: 15;
+}
+
+.loginFrame-form input:-internal-autofill-previewed,
+.loginFrame-form input:-internal-autofill-selected {
+  -webkit-text-fill-color: #FFFFFF !important;
+  transition: background-color 50000s ease-in-out 0s !important;
+}
+
+.loginFrame-operate {
+  width: 100%;
+  margin-bottom: 0px !important;
+}
+
+.loginFrame-operate .ant-form-item-control-input {
+  background-color: transparent;
+}
+
+.loginFrame-exercise .ant-form-item-control-input {
+  background-color: transparent;
+}
+
+.loginFrame-forgot {
+  position: absolute;
+  top: 2px;
+  right: 53px;
+  color: #3256E8 !important;
+  font-size: 13px;
+  z-index: 12;
+}
+
+.loginFrame-switch {
+  position: absolute;
+  background: #3256E8;
+  top: 2px;
+  left: 89.1%;
+}
+
+.loginFrame-switch-en {
+  position: absolute;
+  top: 2px;
+  left: 89.1%;
+  background: #0FBDA0 !important;
+}
+
+.container-bottom {
+  position: relative;
+  width: 100%;
+  height: 15.1%;
+  // height: 40px;
+  // top: 80%;
+  top: 72%;
+  // bottom:10.8%;
+}
+
+#bottom-icon {
+  position: absolute;
+  width: 234px;
+  height: 36px;
+  top: 0px;
+  // top:495px;
+  // top:81%;
+  left: 76.5%;
+  background: url("./bottomLogo.png") no-repeat right;
+  background-size: 134px 36px;
+}
+
+#footer {
+  position: absolute;
+  left: 7.5%;
+  top: 17%;
+  // top:468px;
+  width: 321px;
+  font-size: 13px;
+  font-family:  "Microsoft YaHei", "Segoe UI", Arial, "Pingfang SC", sans-serif;
+  color: rgba(255, 255, 255, 0.45);
+  line-height: 19px;
+}
+
+#resultlog {
+  position: absolute;
+  color: red;
+  height: 16px;
+  z-index: 17;
+}
+
+.langselect {
+  text-align: center;
+  margin-bottom: 10px;
+
+  .ant-select-selection {
+    border-radius: unset;
+  }
+}
+
+.loginFrame-form-blockFlow {
+  .ant-form-item-control-input {
+    height: 42px;
+  }
+}

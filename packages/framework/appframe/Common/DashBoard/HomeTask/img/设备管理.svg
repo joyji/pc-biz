@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="46px" height="45px" viewBox="0 0 46 45" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>设备管理</title>
+    <defs>
+        <linearGradient x1="0%" y1="2.88350112%" x2="95.7669454%" y2="93.1358065%" id="linearGradient-1">
+            <stop stop-color="#E3ECFF" offset="0%"></stop>
+            <stop stop-color="#A8C8FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#30DCCD" offset="0%"></stop>
+            <stop stop-color="#2CC3B6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="15.7453265%" y1="24.6524047%" x2="52.7160645%" y2="60.2202183%" id="linearGradient-3">
+            <stop stop-color="#1A5FD9" offset="0%"></stop>
+            <stop stop-color="#B4CDFE" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#578DEE" offset="0%"></stop>
+            <stop stop-color="#0F56D5" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组" transform="translate(2.7511, 2.7)">
+            <path d="M33.6691237,18.832927 L3.36856286,18.832927 C1.50934648,18.832927 0,20.3657286 0,22.2564798 L0,32.5302933 C0,34.4194039 1.50818825,35.9538462 3.36856286,35.9538462 L33.6691237,35.9538462 C35.5283401,35.9538462 37.0376866,34.4210445 37.0376866,32.5302933 L37.0376866,22.2564798 C37.0376866,20.3673692 35.5294983,18.832927 33.6691237,18.832927 Z M14.5129406,28.8951847 C14.0502255,28.8951847 13.6750812,28.5151919 13.6750812,28.0391177 C13.6750812,27.5663668 14.0586227,27.1830928 14.5129406,27.1830928 L21.2548233,27.1830928 C21.7175798,27.1830928 22.0927241,27.5630855 22.0927241,28.0391598 C22.0927241,28.5119527 21.7091826,28.8952267 21.2548233,28.8952267 L14.5129406,28.8951847 Z M3.36856286,0 C1.50934648,0 0,1.53280162 0,3.42355283 L0,13.6973664 C0,15.5864769 1.50818825,17.1209192 3.36856286,17.1209192 L33.6691237,17.1209192 C35.5283401,17.1209192 37.0376866,15.5881176 37.0376866,13.6973664 L37.0376866,3.42355283 C37.0376866,1.53444224 35.5294983,0 33.6691237,0 L3.36856286,0 Z M14.5129406,10.0622156 C14.0502255,10.0622156 13.6750812,9.68226492 13.6750812,9.20614865 C13.6750812,8.73335568 14.0586227,8.35012372 14.5129406,8.35012372 L21.2548233,8.35012372 C21.7175798,8.35012372 22.0927241,8.73011651 22.0927241,9.20619071 C22.0927241,9.67894162 21.7091826,10.0622156 21.2548233,10.0622156 L14.5129406,10.0622156 Z" id="形状" fill="url(#linearGradient-1)"></path>
+            <ellipse id="椭圆形" fill="url(#linearGradient-2)" fill-rule="nonzero" cx="4.96847015" cy="4.95" rx="1.35503731" ry="1.35"></ellipse>
+            <ellipse id="椭圆形" stroke="url(#linearGradient-3)" stroke-width="0.257142857" fill="#175CD7" opacity="0.200000003" cx="8.58190299" cy="4.95" rx="1.35503731" ry="1.35"></ellipse>
+            <ellipse id="椭圆形" stroke="url(#linearGradient-3)" stroke-width="0.257142857" fill="#175CD7" opacity="0.200000003" cx="12.1953358" cy="4.95" rx="1.35503731" ry="1.35"></ellipse>
+            <ellipse id="椭圆形" fill="url(#linearGradient-4)" cx="30.3270256" cy="30.15" rx="10.453145" ry="10.35"></ellipse>
+            <g id="图标/线性/设置" transform="translate(25.7457, 25.65)" stroke="#FFFFFF">
+                <line x1="4.51679104" y1="1.35" x2="10.2379862" y2="1.35" id="路径-4" stroke-linecap="round"></line>
+                <line x1="4.51679104" y1="4.95" x2="10.2379862" y2="4.95" id="路径-4备份" stroke-linecap="round"></line>
+                <line x1="4.51679104" y1="8.55" x2="10.2379862" y2="8.55" id="路径-4备份-2" stroke-linecap="round"></line>
+                <ellipse id="椭圆形" cx="1.35503731" cy="1.35" rx="1" ry="1"></ellipse>
+                <ellipse id="椭圆形备份" cx="1.35503731" cy="4.95" rx="1" ry="1"></ellipse>
+                <ellipse id="椭圆形备份-2" cx="1.35503731" cy="8.55" rx="1" ry="1"></ellipse>
+            </g>
+        </g>
+    </g>
+</svg>

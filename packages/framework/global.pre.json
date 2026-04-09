@@ -1,0 +1,10 @@
+{
+    "ssoUrl":"https://oneid.rosino.com/esc-sso/oauth2.0/authorize?client_id=1166b5c5e59088473328&response_type=code&redirect_uri=https%3A%2F%2Fmleasing-pre.rosino.com%2F%23%2Fauth%2Fcall_back&state=pc-biz-lease",
+    "logoutUrl":"https://oneid.rosino.com/esc-sso/logout?service=https%3A%2F%2Fmleasing-pre.rosino.com%2F%23%2Fauth%2Fcall_back",
+    "zhaokunConfig": {
+        "sipUrl": "wss://sip.zkiccs.com:7443",
+        "socketUrl": "https://cti.zkiccs.com/wss/esl"
+    },
+    "enableHotKeys": false,
+    "enableShowAllItems": false
+}

@@ -1,0 +1,361 @@
+body, html{
+  height: 100%;
+  min-height: 100%;
+  max-height: 100%;
+}
+
+
+.ui-h100{
+  height: 100%;
+  min-height: 100%;
+  max-height: 100%;
+
+  .sign_warp{
+
+    position: fixed;
+    top: 0;//85px;//框架顶部的固定高度
+    // left: var(--nav-tree-width);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+   
+    .seal-btn-wrapper{
+      position: fixed;
+      bottom: 0px;
+      left: 0;
+      box-sizing: border-box;
+      width: 180px;
+      height: 60px;
+      z-index: 2;
+      text-align: center;
+      background: #fff;
+
+      
+      .btn{   
+        padding: 16px 78px; font-size: 20px; cursor: pointer;  border-radius: 4px;}
+
+      .btn-danger{   
+         padding: 11px 16px;
+         font-size: 13px;
+         cursor: pointer;
+         border-radius: 4px;
+         color: #fff;
+         background-color: #0F56D5;
+         border: none;
+         width: 80%;
+         margin-top: 10px;
+        }
+     
+    }
+
+    .sign_zoom{
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      width: 100%;
+      z-index: 2;
+      text-align: center;
+      margin-top: 8px;
+      .box{
+        background: #fff;
+        display: flex;
+      }
+
+      .btnZoom{
+        display: block;
+        width: 70px;
+        height: 26px;
+        text-align: center;
+        line-height: 26px;
+        border: 1px solid #e4e9ee;
+        background: #fff;
+       
+        border-radius: 4px;
+        cursor: pointer;
+        padding-left: 20px;
+        color: rgba(0, 0, 0, 0.88) !important;
+      }
+
+      .zoomin{
+        background: url(../style/pic/zoomin.svg) no-repeat 10px center;
+        background-size: 16px 16px;   
+        margin-right: 10px;     
+      }
+      .zoomout{
+        background: url(../style/pic/zoomout.svg) no-repeat 10px center;
+        background-size: 16px 16px;        
+      }
+      
+    }
+
+    .sign_left{
+      position: fixed;
+      width: 180px;
+      top: 100px;
+      left:0;// var(--nav-tree-width);
+      height: calc(100vh - 100px);
+      background-color: #fff;
+      z-index: 9;
+      padding: 0px 12px 70px;
+      overflow-y: scroll;
+      color: rgba(0, 0, 0, 0.88) !important;
+
+
+      .roleList {
+        .roleInfo{
+          font-weight: bold; 
+          padding-bottom: 10px;
+          padding-top: 30px;
+          line-height: 21px;
+      
+          .blueIco{width: 4px; height: 14px; background-color: #02A7F0;display: inline-block;margin-right: 5px; }    
+        }
+      
+        .signBox{
+          .dragArea{border: 1px solid #e4e9ee;padding: 10px 0;margin: 10px 0;border-radius: 4px;cursor: grab;width: 124px;}
+          .spnSignTypeName{font-weight: bold;padding-bottom: 10px;color: #666;}
+          
+
+          .dragArea{
+            text-align: center;
+    
+            img{
+              width: 100px;
+              height: 100px;
+            }
+          }
+        }  
+      }
+    }  
+    
+    .sealDel{
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      cursor: pointer; 
+    }
+    
+  }
+
+  .pageView, .sign_content {
+    position: relative;
+    line-height: 0em;
+  }
+  .pageView{
+    // 与左侧 操作栏保持对齐
+    margin: 0px auto;//27
+  
+    .pageCanvas{
+      position: absolute;
+      left: 0;
+      top: 0;
+      border-bottom: 2px solid #ececec;
+    }  
+  }
+   
+  // .sealView {
+  //   position: absolute;
+  //   background-size:cover;
+  //   color: black;
+  
+  //   .signText{
+  //     text-align: center;
+  //     display: inline-block;
+  //     width: 100%;
+  //     padding-top: 23%;
+  //     font-size: 13px;
+  //     font-weight: bold;
+  //   }
+  // }
+  .sealView{
+    width: 124px !important;//136px !important;
+    height: 60px !important;
+    border-radius: 4px;
+    position: absolute;
+    background-size:cover;
+    color: black;   
+
+    
+      
+  // 时间戳的高度调小
+  &.date{
+    height: 20px !important;
+    width: 78px !important;
+
+    .signText{       
+      padding-top: 10px !important;
+    }
+    .roleInfoVNode{
+      width: 78px !important;
+      height: 18px !important;
+      text-align: center;
+    }
+  }
+    .signText{
+      text-align: center;
+      display: inline-block;
+      width: 100%;
+      padding-top: 23%;
+      font-size: 13px;
+      font-weight: bold;
+    }
+  
+    &.blue{
+      border:1px dashed #6Eaad7;
+      background-color: #EBF5FF;
+      color: #6Eaad7;
+    }
+    &.orange{
+      border:1px dashed #FAA572; 
+      background: #FFF5EE;
+      color:#FAA572;
+    }
+    &.purple{ 
+      border:1px dashed #A6AEFF; 
+      background: #EEEFFF;
+      color:#A6AEFF;
+    }
+    &.green{ 
+      border:1px dashed #98C091; 
+      background: #EDFFEA;
+      color: #98C091;
+    }
+    &.red{
+      border:1px dashed #FA7272; 
+      background: #FFEFEF;
+      color: #FA7272;
+    }
+    &.yellow{
+      border:1px dashed #E7C14C; 
+      background: #FFFAE9;
+      color: #E7C14C;
+    }
+    &.pink{
+      border:1px dashed #FF6C97 ; 
+      background: #FFF4F8;
+      color: #FF6C97;
+    }
+    &.brown{
+      border:1px dashed #CA9778 ; 
+      background: #FFF8F3;
+      color: #CA9778;
+    }
+    &.cyan{
+      border:1px dashed #69CEC5; 
+      background: #E4FFFD ;
+      color: #69CEC5;
+    }
+    &.olive{
+      border:1px dashed #8E8C5E; 
+      background: #F1F1EC;
+      color: #8E8C5E;
+    }
+    &.default{ 
+      border:1px dashed #537DC8; 
+      background: #E8F0FF;
+      color: #537DC8;
+    }
+  }
+  .roleInfoVNode{
+    color: #fff;
+  
+    &.blue{
+      border: 1px solid #6Eaad7;
+      background-color: #6Eaad7; 
+     }
+    &.orange{
+      border: 1px solid #FAA572;  
+      background-color: #FAA572;  
+    }
+    &.purple{
+      border: 1px solid #A6AEFF;  
+      background-color: #A6AEFF;  
+    }
+    &.green{
+      border: 1px solid #98C091;  
+      background-color: #98C091;  
+    }
+    &.red{
+      border: 1px solid #FA7272;  
+      background-color: #FA7272;  
+    }
+    &.yellow{
+      border: 1px solid #E7C14C;  
+      background-color: #E7C14C;  
+    }
+    &.pink{
+      border: 1px solid #FF6C97;  
+      background-color: #FF6C97;  
+    }
+    &.brown{
+      border: 1px solid #CA9778;  
+      background-color: #CA9778;  
+    }
+    &.cyan{
+      border: 1px solid #69CEC5;  
+      background-color: #69CEC5;  
+    }
+    &.olive{
+      border: 1px solid #8E8C5E;  
+      background-color: #8E8C5E;  
+    }  
+    &.default{ 
+      border: 1px solid #537DC8;  
+      background-color: #537DC8;
+    }
+  }
+  
+  // .sealView
+  // .roleInfoVNode.default{
+  //   border: 1px solid #999;  
+  //   background-color: #999;  
+  // }
+  
+  .roleInfoVNode{ 
+    position: absolute;
+    width: 124px;//136px; 
+    height: 34px;
+    padding: 0px 5px; //4px 5px
+    z-index: 2;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    line-height: 16px;
+    text-align: left;
+    font-size: 12px;
+    color: #FFFFFF;
+    letter-spacing: 0; 
+   
+    word-break: break-all;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2; /* 这里是超出几行省略 */
+    overflow: hidden; 
+  }
+  
+  .sign_content{
+    overflow-y: scroll;
+    height: 100%;
+    width: 100%;
+    // width: calc(100% + 180px);
+  }
+  .sign_content.full{
+    width: 100% !important;
+  }
+
+  
+}
+ 
+.dateImg{border: 1px solid red;margin-top: 5px;border-radius: 4px;}
+// 超过两行省略号
+.twoLineText{
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}

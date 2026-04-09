@@ -1,0 +1,49 @@
+.tooltip-toolTips {
+  position: absolute;
+  z-index: 1060;
+  display: block;
+  visibility: visible;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.tooltip-toolTips-arrow {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  //bottom: 3px;
+  border-width: 5px;
+  //border-top-color: rgba(0, 0, 0, 0.85);
+  left: 50%;
+  margin-left: -5px;
+  &-top {
+    bottom: -10px;
+    border-top-color: rgba(0, 0, 0, 0.85)
+  }
+  &-bottom {
+    top: -10px;
+    border-bottom-color: rgba(0, 0, 0, 0.85)
+  }
+  &-right{
+    top: 50%;
+    margin-top: -5px;
+    left: -10px !important;
+    border-right-color: rgba(0, 0, 0, 0.85);
+    margin-left: 0px !important;
+  }
+}
+
+.tooltip-toolTips-inner {
+  max-width: 400px;
+  padding: 8px 10px;
+  color: #fff;
+  text-align: left;
+  text-decoration: none;
+  background-color: rgba(0, 0, 0, 0.85);
+  border-radius: 4px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+  min-height: 34px;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}

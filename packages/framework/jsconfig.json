@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es6",
+    "baseUrl": ".",
+    "paths": {
+      "@amix/tools/*": ["../tools/src/*"],
+      "@amix/tools": ["../tools/src/index"],
+      "@amix/components": ["../components/src/index"],
+      "@/*": ["./src/*"],
+    }
+  },
+  "exclude": ["node_modules", "static"],
+  "include": ["src/**/*", "app/**/*", "appframe/**/*", "appfinancing/**/*"]
+}

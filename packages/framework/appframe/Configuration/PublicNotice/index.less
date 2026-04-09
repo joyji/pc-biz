@@ -1,0 +1,47 @@
+.notice-view{
+    padding-bottom: 20px;
+    min-height: 200px;
+    &-title{
+        font-size: 16px;
+        color: rgba(0,0,0,0.90);
+        font-weight: 600;
+    }
+    &-time{
+        font-size: 12px;
+        color: rgba(0,0,0,0.40);
+        font-weight: 400;
+    }
+    &-content{
+        font-size: 13px;
+        color: rgba(0,0,0,0.90);
+        font-weight: 400;
+    }
+    &-fileList{
+        &-title{
+            font-size: 13px;
+            color: rgba(0,0,0,0.90);
+            font-weight: 600;
+        }
+    }
+    &-file{
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        overflow: hidden;
+        &-container{
+            display: flex;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+        cursor: pointer;
+        border-bottom: 1px solid rgba(0,0,0,0.9);
+        padding-bottom: 2px;
+        
+    }
+}
+
+.ro-modal-com:has(.publice-notice-info-orgManager) {
+    // overflow-y: hidden !important;
+    .ant-col-4 > a {
+        display: none;
+    }
+}

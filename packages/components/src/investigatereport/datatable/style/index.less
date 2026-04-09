@@ -1,0 +1,77 @@
+@import "../../../../style/index.less";
+
+.@{prefix}-edit-table{
+  padding: 50px 2px 2px 2px;
+  td {
+    padding: @tableCellPadding - 2px;
+  }
+}
+.@{prefix}-report-table-td-com {
+  display: flex;
+  justify-content: center;
+  //height: @inputHeightBase - 1px;
+  & > .ant-input-affix-wrapper{
+    height: @inputHeightBase - 1px;
+    input{
+      height: @inputHeightBase - 1px !important;
+    }
+  }
+  .ant-select-selection--single{
+    height: @inputHeightBase - 1px !important;
+  }
+  .ant-input{
+    height: @inputHeightBase - 1px !important;
+  }
+  & .ant-upload .ant-btn {
+    width: 50px;
+    & .ro-icon {
+      margin-left: 0!important;
+      margin-right: 0!important;
+    }
+  }
+}
+.@{prefix}-report-table-td-required {
+  display: flex;
+  &:before {
+    display: inline-block;
+    text-align: center;
+    margin-right: 4px;
+    content: "*";
+    line-height: 2;
+    font-size: @font-size-default;
+    color: #f5222d;
+  }
+  & > .ant-input-group-wrapper > .ant-input-group > .ant-input-group-addon > .ant-btn-sm {
+     height: 22px;
+     border-color: #FFF;
+  }
+  & > .ant-input-group-wrapper > .ant-input-group > .ant-input-group-addon > .ant-btn-clicked:after {
+    display: none;
+  }
+}
+
+.@{prefix}-report-table-td-help {
+  margin-left: 10px;
+  color: #f5222d;
+}
+
+.ant-table-thead {
+  tr > th {
+    background: #f6f6f6 !important;
+  }
+}
+
+.@{prefix}-data-table-common {
+  padding: 2px;
+}
+
+.@{prefix}-data-table-nowrap {
+  th,td { white-space: nowrap; }
+  .ant-table-body {
+    //overflow: auto !important;
+  }
+}
+
+.ant-pagination-options > .ant-pagination-options-size-changer{
+  width:auto !important;
+}

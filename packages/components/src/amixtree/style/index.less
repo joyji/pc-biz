@@ -1,0 +1,20 @@
+.amix-tree-with-context-menu{
+  height: 100%;
+  .amix-tree-context-menu{
+    position:absolute;
+    outline:none;
+    z-index: 1050;
+    .ant-menu-item{
+      height:30px;
+      line-height: 30px;
+      font-size: smaller;
+    }
+  }
+  .ant-tree-node-content-wrapper{
+    width: calc(~"100% - 50px");
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+
+  }
+}

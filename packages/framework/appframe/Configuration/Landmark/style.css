@@ -1,0 +1,8 @@
+#landmark-container {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.ro-data-table-btn-container {
+    min-width: 189px;
+}

@@ -1,0 +1,79 @@
+@prefix: ro;
+.amix-son-datatable-div{
+  .ant-table{
+    // margin-block: -5px !important;
+    overflow: scroll !important;
+    
+  }
+  .ant-table-content > .ant-table-body{
+    margin:0 0;
+  }
+  td.@{prefix}-data-table-first-td{
+    display:flex;
+  }
+  tr.ant-table-expanded-row td > .ant-table-wrapper {
+    margin: 0 15px 0;
+  }
+}
+
+.ant-table-cell:has(.ant-table-row-expand-icon) {
+  text-align: center;
+  .ant-table-row-expand-icon {
+    float: unset;
+    border: 1px solid #d9d9d9 !important;
+    color: #d9d9d9 !important
+  }
+}
+
+.amix-son-datatable-div
+  //控制子表自定义样式
+  .ant-table-wrapper .ant-table.ant-table-small .ant-table-tbody .ant-table-wrapper:only-child .ant-table {
+
+    .ant-table-thead{
+      tr th{
+        background:#E8E8E8 !important;
+      }
+    }
+
+    //控制子表单元格中的input框的长度
+    td.ant-table-cell{
+      input[type='text']{
+        min-width: 150px;
+      }
+    }
+
+  }
+
+
+//子表的样式
+tr.ant-table-expanded-row td > .ant-table-wrapper {
+  // overflow: scroll;
+}
+
+.ant-table-wrapper tr.ant-table-expanded-row td{
+  background: #FAFAFA;
+}
+.ant-table-wrapper tr.ant-table-expanded-row:hover td{
+  background: transparent !important;
+}
+
+.ant-table-wrapper .ant-table.ant-table-small .ant-table-thead tr th {
+  border-inline-end: 1px solid #f0f0f0;
+  border-color: hsl(0, 0%, 91%) !important
+}
+ 
+
+.ant-table-wrapper .ant-table.ant-table-small .ant-table-tbody .ant-table-wrapper:only-child .ant-table {
+  margin-block: -15px;
+  margin-inline: 10px -8px; 
+  border: 1px solid #f0f0f0;
+  margin: 10px 10px;
+  td{
+    background: transparent !important;
+    border-inline-end: 1px solid #f0f0f0;
+  }
+ 
+  tr:hover td {
+    background: var(--hoverColor) !important;
+  }
+}

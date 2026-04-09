@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="42px" height="43px" viewBox="0 0 42 43" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>通知书</title>
+    <defs>
+        <linearGradient x1="8.11299656%" y1="0%" x2="88.340804%" y2="95.7756917%" id="linearGradient-1">
+            <stop stop-color="#E3ECFF" offset="0%"></stop>
+            <stop stop-color="#A8C8FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="15.7453265%" y1="49.4890688%" x2="52.7160645%" y2="50.2060088%" id="linearGradient-2">
+            <stop stop-color="#1A5FD9" offset="0%"></stop>
+            <stop stop-color="#B4CDFE" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#578DEE" offset="0%"></stop>
+            <stop stop-color="#0F56D5" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="15.7453265%" y1="24.9643721%" x2="52.7160645%" y2="60.0944322%" id="linearGradient-4">
+            <stop stop-color="#1A5FD9" offset="0%"></stop>
+            <stop stop-color="#B4CDFE" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="通知书" transform="translate(0.5011, 0.8)">
+            <g id="编组" transform="translate(-0, -0)">
+                <rect id="矩形" fill="url(#linearGradient-1)" x="0" y="0" width="33.6823561" height="36.8" rx="2.57142857"></rect>
+                <rect id="矩形" stroke="url(#linearGradient-2)" stroke-width="0.257142857" fill="#175CD7" opacity="0.200000003" x="12.7760661" y="9.2" width="16.2604478" height="2.3" rx="1.15"></rect>
+                <rect id="矩形备份-2" stroke="url(#linearGradient-2)" stroke-width="0.257142857" fill="#175CD7" opacity="0.200000003" x="12.7760661" y="25.3" width="16.2604478" height="2.3" rx="1.15"></rect>
+                <ellipse id="椭圆形" fill="url(#linearGradient-3)" cx="30.3270256" cy="31.05" rx="10.453145" ry="10.35"></ellipse>
+                <g id="通知中心" transform="translate(22.584, 23.4)" fill="#FFFFFF" fill-rule="nonzero">
+                    <rect id="矩形" opacity="0" x="0" y="0" width="15.3570896" height="15.3"></rect>
+                    <path d="M7.03866105,3.25125 L7.03866105,2.55000498 L8.31842851,2.55000498 L8.31842851,3.25125 C10.3660354,3.56999502 11.9657373,5.22750498 12.1577009,7.33125498 L12.1577009,11.475 L3.19938866,11.475 L3.19938866,7.33125498 C3.39135228,5.22750498 4.9910541,3.50625498 7.03866105,3.25125 Z M4.47915612,10.200005 L10.8779334,10.200005 L10.8779334,7.65 C10.8779334,5.86499502 9.47021022,4.46250498 7.67854478,4.46250498 C5.88687933,4.46250498 4.47915612,5.86499502 4.47915612,7.65 L4.47915612,10.200005 Z M5.75890858,12.112505 L9.59818097,12.112505 L9.59818097,13.3875 L5.75890858,13.3875 L5.75890858,12.112505 Z" id="形状"></path>
+                </g>
+                <rect id="矩形备份" stroke="url(#linearGradient-2)" stroke-width="0.257142857" fill="#175CD7" opacity="0.200000003" x="12.7760661" y="17.25" width="16.2604478" height="2.3" rx="1.15"></rect>
+                <ellipse id="椭圆形备份" stroke="url(#linearGradient-4)" stroke-width="0.257142857" fill="#175CD7" opacity="0.200000003" cx="8.13022388" cy="18.4" rx="2.32292111" ry="2.3"></ellipse>
+                <ellipse id="椭圆形备份-3" stroke="url(#linearGradient-4)" stroke-width="0.257142857" fill="#175CD7" opacity="0.200000003" cx="8.13022388" cy="10.3" rx="2.32292111" ry="2.3"></ellipse>
+                <ellipse id="椭圆形备份-2" stroke="url(#linearGradient-4)" stroke-width="0.257142857" fill="#175CD7" opacity="0.200000003" cx="8.13022388" cy="26.45" rx="2.32292111" ry="2.3"></ellipse>
+            </g>
+        </g>
+    </g>
+</svg>

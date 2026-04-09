@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="12px" height="12px" viewBox="0 0 12 12" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 64 (93537) - https://sketch.com -->
+    <title>IconMessageWarning</title>
+    <desc>Created with Sketch.</desc>
+    <g id="IconMessageWarning" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M6,12 C2.6859375,12 0,9.3140625 0,6 C0,2.6859375 2.6859375,0 6,0 C9.3140625,0 12,2.6859375 12,6 C12,9.3140625 9.3140625,12 6,12 L6,12 Z" id="Path" fill="#FF9900" transform="translate(6.000000, 6.000000) scale(1, -1) translate(-6.000000, -6.000000) "></path>
+        <rect id="矩形" fill="#FFFFFF" x="5.5" y="2.7" width="1" height="4.28571429" rx="0.2"></rect>
+        <rect id="矩形" fill="#FFFFFF" x="5.25" y="8" width="1.5" height="1.5" rx="0.75"></rect>
+    </g>
+</svg>

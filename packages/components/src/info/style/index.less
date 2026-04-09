@@ -1,0 +1,445 @@
+@import "../../../style/index.less";
+.@{prefix}-basicInfo {
+  .@{prefix}-info {
+    .ant-form-item{
+      margin-bottom:0px !important
+    }
+    .ant-form-item-explain {
+      min-height: 0 !important;
+      font-size: 12px !important;
+    }
+
+    .ant-form-item-control-input-content {
+      font-size: 12px !important;
+    }
+
+    .ant-form-item-control {
+      display: flex;
+      height: 100%;
+      justify-content: center;
+      position: relative;
+      // top: 6px;
+    }
+
+    .ant-form-row {
+      width: 100%;
+    }
+
+    .ro-item {
+      margin: 2px 0;
+    }
+    .@{prefix}-item-required{
+      .ant-input-affix-wrapper:not(.ant-input-affix-wrapper-disabled):not(.@{prefix}-readonly-input){
+        background-color: #FFFCE8 !important;
+        input {
+        background-color: #FFFCE8 !important;
+        }
+        .ant-input:not(.ant-input-disabled){
+          background-color: #FFFCE8 !important;
+        }
+      }
+      .@{prefix}-address:not(.@{prefix}-address-disabled){
+        background-color: #FFFCE8 !important;
+        }
+        .ant-select:not(.ant-select-disabled){
+          .ant-select-selector{
+            background-color: #FFFCE8 !important;
+            }
+        }
+      
+      .ant-picker{
+      background-color: #FFFCE8 !important;
+      }
+     
+      .@{prefix}-input-picker{
+        background-color: #FFFCE8 !important;
+      }
+      .@{prefix}{
+
+      }
+    }
+    .ro-item-warn{
+        .ro-readonly-input{
+          background-color: #FFECE8 !important;
+          input{
+          color: rgba(0,0,0,0.60) !important;
+
+          }
+        }
+        .ant-radio-group{
+          background-color: #FFECE8 !important;
+        }
+        .ant-select-selector{
+          background-color: #FFECE8 !important;
+        }
+        .ant-checkbox-group{
+          background-color: #FFECE8 !important;
+        }
+        .ant-picker{
+          background-color: #FFECE8 !important;
+        }
+        .ro-address-disabled{
+          background-color: #FFECE8 !important;
+        }
+        textarea{
+          background-color: #FFECE8 !important;
+        }
+
+    }
+
+    .ant-form-item-label label {
+      //font-size: 12px !important;
+      height: 32px;
+      line-height: 1.3215em;
+    }
+    .ant-input-group{
+      height: 27px;
+      .ant-input-affix-wrapper{
+        height: 100%;
+
+      }
+    }
+
+
+
+
+    &-anchor {
+      position: fixed;
+      bottom: 10px;
+      right: 10px;
+      z-index: 999;
+    }
+
+    &-panel {
+      display: flex;
+      flex-wrap: wrap;
+      flex-grow: 1
+    }
+
+    &-container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 0 12px 12px;
+      //justify-content: center;
+    }
+
+    &-ctaTable {
+      & > div:nth-of-type(1) {
+        width: 100%;
+      }
+    }
+
+    &-item-container {
+      display: flex;
+      margin-bottom: @formItemBottom;
+      // flex-direction:column;
+      &-rightMark {
+        // width: 22px;
+        height: 28px;
+        margin-right: 6px;
+        margin-top: 6px;
+        z-index: 2;
+        text-align: center;
+
+        & svg {
+          // color: var(--themeColor);
+        }
+      }
+
+      &-rightMark2 {
+        margin-left: 6px;
+
+        & svg {
+          color: var(--themeColor);
+        }
+      }
+
+      .ant-form-item-label {
+        display: flex;
+        height: 100%;
+        position: relative;
+      }
+
+      &-err-note {
+        color: rgba(150, 150, 150, 0.8);
+        font-size: 0.8em;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        line-height: 39px;
+        margin-left: 10px;
+        user-select: none
+      }
+
+      &-note {
+        color: rgba(150, 150, 150, 0.8);
+        font-size: 0.8em;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        display: flex;
+        align-items: center;
+        user-select: none;
+        padding-top: 6px;
+        width: 200px;
+        white-space: pre-line;
+        position: relative;
+        top: -8px;
+      }
+
+      &-err-text {
+        color: rgba(150, 150, 150, 0.8);
+        font-size: 1.2em;
+        line-height: 39px;
+        margin-left: 10px;
+        height: 20px;
+        margin-top: 12px;
+        padding-left: 10px;
+        white-space: nowrap;
+      }
+
+      &-text {
+        min-width: 50px;
+        color: rgba(150, 150, 150, 0.8);
+        font-size: 0.8em;
+        display: flex;
+        align-items: center;
+        height: 20px;
+        margin-top: 12px;
+        padding-left: 10px;
+        white-space: nowrap;
+      }
+
+      & > div:nth-of-type(1) {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center !important;
+        // margin-right: 12px;
+      }
+    }
+
+    &-td {
+      padding: 0 5px 0 5px;
+
+      div:nth-of-type(1) {
+        align-items: center;
+      }
+    }
+
+    &-align {
+      div:nth-child(1) {
+        text-align: left;
+      }
+    }
+
+    &-right {
+      .ant-form-item-no-colon {
+        text-align: right;
+      }
+
+      /*div:nth-child(1){
+        text-align: right;
+      }*/
+    }
+
+    .ant-form-explain {
+      white-space: nowrap;
+    }
+
+    &-between {
+      div:nth-of-type(1) {
+        label {
+          display: flex;
+          justify-content: space-between;
+
+          &:after {
+            margin-left: auto;
+          }
+
+          span {
+            text-align: left;
+          }
+        }
+      }
+    }
+
+    &-table {
+      border: 1px solid #e0dcdc;
+      width: 100%;
+      color: #e0dcdc;
+    }
+
+    &-button {
+      position: absolute;
+      width: 100%;
+      background: #FFF;
+      text-align: left;
+
+      button + button {
+        margin-left: 10px;
+      }
+    }
+
+    .ant-form-horizontal .ant-form-item-label {
+      line-height: 40px;
+    }
+
+    .ant-form-item-control-wrapper {
+      width: 70%;
+      flex-grow: 1;
+      margin-bottom: 2px;
+      padding-left: 10px;
+    }
+
+    .ant-form-item-label {
+      width: 132px;
+      min-width: 132px;
+      align-items: flex-start;
+      display: flex;
+
+      label {
+        width: 100%;
+      }
+
+      .ant-form-item-required:not(.ant-form-item-required-mark-optional)::before {
+        // position: absolute;
+        // top: 3px;
+        // right: 0;
+      }
+
+      //text-overflow: ellipsis;
+    }
+
+    & .ant-form-item-explain-connected {
+      position: relative;
+      white-space: nowrap;
+      transform: scale(0.8);
+      width: 300px;
+      right: 30px;
+      height: 0px;
+      bottom: 2px;
+    }
+
+    .formItemlabel {
+      //font-size: 12px !important;
+      //width: 140px;
+      // height:100%;
+    }
+
+    & .@{prefix}-item {
+      min-height: 39px;
+    }
+
+    .ant-form-item-children {
+      color: #111111;
+    }
+
+    .ant-calendar-picker {
+      width: 100%;
+    }
+
+    .ant-form-explain {
+      font-size: 12px;
+    }
+
+    .ant-collapse > .ant-collapse-item > .ant-collapse-header {
+      color: #9fa1a3
+    }
+
+    .compare-warning > label > span {
+      background: red;
+      color: #FFFFFF;
+      padding: 5px;
+    }
+
+    .ant-select-single:not(.ant-select-customize-input) .ant-select-selector {
+      height: 28px;
+    }
+
+    .ant-select-single .ant-select-selector .ant-select-selection-item, .ant-select-single .ant-select-selector .ant-select-selection-placeholder {
+      line-height: 30px;
+    }
+
+    .ant-picker-input > input {
+      height: 24px;
+      font-size: 13px;
+    }
+
+    textarea.ant-input {
+      height: auto;
+    }
+   
+
+  }
+  & .ant-form-item-control>.ant-form-item-control-input>.ant-form-item-control-input-content>.@{prefix}-basicTable{
+    &>.@{prefix}-data-table-buttons-common{
+      padding: 12px 0;
+    }
+    &>.@{prefix}-data-table-common{
+      padding: 0;
+    }
+  }
+  .ant-checkbox-group{
+    min-height: 28px;
+    display: flex;
+    align-items: center;
+  }
+  .@{prefix}-textarea{
+    margin-top: 8px;
+  }
+  .ant-input-textarea{
+    margin-top: 8px;
+  }
+}
+
+.ant-form-item-control-input-content {
+  div:has(input.ro-readonly-input) {
+    -webkit-user-select: none !important;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none !important;
+  }
+}
+
+.ant-form-item-control-input-content:has(> span.ro-readonly-input) {
+  /* 子元素span具有类名ro-readonly-input的样式 */
+  -webkit-user-select: none !important;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none !important;
+}
+
+.@{prefix}-itemArea{
+  max-width: 100% !important;
+  width: 100%;
+  .ant-form-item-explain-error{
+    position: absolute;
+    top: -10px;
+  }
+  &>.ant-form-item-control-wrapper{
+    width: calc(~"100% - 159px");
+  }
+}
+.@{prefix}-item {
+  display: flex;
+  margin:10px 0px;
+  align-items: center;
+  min-height: 39px;
+  // max-width: 600px;
+  // min-width: 200px;
+  padding-right: 5px;
+  width:100%;
+  label {
+    display: inline-flex;
+    line-height: 32px;
+    white-space: normal;
+  }
+}
+
+//当form表单嵌套在card 里面时，重新调整表单的padding
+.ant-card-body{
+  .ro-info{padding: 0 !important;}
+
+  .ro-info-container{
+    padding: 0 0px 1px !important;
+  }
+
+}

@@ -1,0 +1,98 @@
+{
+  "name": "amix-generator",
+  "displayName": "amix-generator",
+  "description": "Amix前端框架扩展，用于快速生成模块和页面组件、代码块、代码提示和补全",
+  "author": "weisen",
+  "publisher": "weisen",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.30.0"
+  },
+  "categories": [
+    "Other",
+    "Snippets"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onCommand:extension.initAmixModule",
+    "onCommand:extension.initAmixPage",
+    "onCommand:extension.addButton"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "javascript",
+        "path": "./src/snippets/index.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "extension.initAmixModule",
+        "title": "新增Amix模块"
+      },
+      {
+        "command": "extension.initAmixPage",
+        "title": "新增Amix页面"
+      },
+      {
+        "command": "extension.addButton",
+        "title": "新增按钮(addButton)"
+      },
+      {
+        "command": "extension.openModal",
+        "title": "新增弹窗(openModal)"
+      },
+      {
+        "command": "extension.rest",
+        "title": "新增网络请求(rest.get)"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "extension.initAmixModule",
+          "group": "navigation"
+        },
+        {
+          "command": "extension.initAmixPage",
+          "group": "navigation"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "extension.addButton",
+          "group": "navigation",
+          "when": "editorLangId == vue"
+        },
+        {
+          "command": "extension.openModal",
+          "group": "navigation",
+          "when": "editorLangId == vue"
+        },
+        {
+          "command": "extension.rest",
+          "group": "navigation",
+          "when": "editorLangId == vue"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "postinstall": "node ./node_modules/vscode/bin/install",
+    "build": "npm i -g vsce && vsce package",
+    "test": "node ./node_modules/vscode/bin/test"
+  },
+  "devDependencies": {
+    "@types/mocha": "^2.2.42",
+    "@types/node": "^18.0.0",
+    "eslint": "^4.11.0",
+    "typescript": "^3.1.4",
+    "vscode": "^1.1.36"
+  },
+  "dependencies": {
+    "change-case": "^3.1.0",
+    "fs": "0.0.1-security",
+    "fs-extra": "^7.0.1"
+  },
+  "repository": "http://192.168.60.43:18001/rdc/roface-vue.git"
+}

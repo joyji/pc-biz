@@ -1,0 +1,87 @@
+@import "../../../style/index.less";
+
+
+.@{prefix}-additional-navigation {
+  &-inactive {
+    position: fixed;
+    top: 240px;
+    LEFT: 0;
+    width: 32px;
+    height: 32px;
+    z-index: 18;
+    background: rgba(255, 255, 255, 0.90);
+    border: 1px solid #E2E2E2;
+    box-shadow: 0 0 10px 0 rgba(123, 123, 123, 0.30);
+    border-radius: 0 16px 16px 0;
+    cursor: pointer;
+
+    &-bg {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      width: 100%;
+      border-radius: 4px;
+    }
+  }
+
+  &-menu {
+    font-size: 13px;
+    color: #000000;
+  }
+
+  &-active {
+    position: fixed;
+    top: 240px;
+    LEFT: 0;
+    z-index: 18;
+    background: #FFFFFF;
+    box-shadow: 0 0 10px 0 rgba(123, 123, 123, 0.30);
+    border-radius: 4px;
+    padding: 10px 12px;
+    cursor: default;
+  }
+
+  &-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+
+    &-title {
+      font-family:  "Microsoft YaHei", "Segoe UI", Arial, "Pingfang SC", sans-serif;
+      font-size: 12px;
+      color: #333333;
+      font-weight: 400;
+    }
+
+    &-anchor {
+      color: #9C9C9C;
+
+      &-active {
+        color: #0F56D5;
+        transform: rotate(45deg);
+      }
+    }
+  }
+
+  &-list {
+    cursor: pointer;
+    font-family:  "Microsoft YaHei", "Segoe UI", Arial, "Pingfang SC", sans-serif;
+    font-size: 12px;
+    text-align: left;
+    line-height: 20px;
+    font-weight: 400;
+  }
+
+  &-item {
+    color: rgba(0, 0, 0, 0.90);
+    border-left: 2px solid #E7E7E7;
+    padding: 2px 0px;
+    &-active {
+      border-left: 2px solid #0052D9;
+      color: #0052D9;
+    }
+  }
+
+}

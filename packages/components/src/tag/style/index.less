@@ -1,0 +1,52 @@
+@import "../../../style/index.less";
+.@{prefix}-tag-container {
+    display: inline-block;
+
+    .@{prefix}-tag-custom {
+        padding: 3px 8px;
+        border: none;
+        margin-right: 0;
+    }
+
+    .@{prefix}-tag-small {
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    .@{prefix}-tag-medium {
+        font-size: 13px;
+        line-height: 18px;
+    }
+
+    .@{prefix}-tag-default {
+        border-radius: 0;
+    }
+
+    .@{prefix}-tag-round {
+        border-radius: 11px;
+    }
+
+    .@{prefix}-tag-colorless {
+        color: rgba(0, 0, 0, 0.65);
+        background: #FBFBFB;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .@{prefix}-tag-maincolor {
+        color: var(--primary);
+    }
+
+    .@{prefix}-tag-disabled {
+        color: rgba(0, 0, 0, 0.25);
+        background: #F2F2F2;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+
+        .ant-tag-close-icon {
+            color: rgba(0, 0, 0, 0.25);
+        }
+
+        .ant-tag-close-icon:hover {
+            color: rgba(0, 0, 0, 0.25);
+        }
+    }
+}

@@ -1,0 +1,137 @@
+.ro-template-board {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  &-header {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    left: 16px;
+    height: 68px;
+    width: calc(100% - 33px);
+    padding: 7px 0;
+    z-index: 666;
+
+    &-widgets-item {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 70px;
+      padding: 0 10px;
+      height: 50px;
+      margin: 0 5px;
+      white-space: nowrap;
+      text-align: center;
+      border-radius: 5px;
+      border: 1px solid #CCCCCC;
+      box-shadow: 0 0 7px 0 #ddd;
+      background: #fff;
+
+      &:hover {
+        cursor: pointer;
+        box-shadow: 0 0 6px 1px #ccc
+      }
+    }
+  }
+
+  &-body {
+    width: calc(~"100% + 6px");
+    // overflow: auto;
+
+    &-layout {
+      min-height: 500px;
+    }
+
+    &-implwidget {
+      position: relative;
+      box-shadow: 0 0 6px 1px #ccc;
+
+      &-spin {
+        position: absolute;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        background: rgba(224, 224, 224, 0.3)
+      }
+
+      &-delfalse {
+        display: none !important;
+      }
+
+      &-deltrue {
+        position: absolute;
+        right: 10px;
+        top: 10px;
+        transform: scale(1.8);
+        box-shadow: 0 0 3px 1px #686262;
+        border-radius: 100%;
+        color: red !important;
+        cursor: pointer;
+        z-index: 501;
+        pointer-events: auto !important;
+      }
+    }
+  }
+}
+
+
+//.react-grid-layout {
+//  position: relative;
+//  transition: height 200ms ease;
+//}
+
+.vue-grid-item {
+  transition: all 200ms ease;
+  transition-property: left, top;
+  overflow: hidden;
+}
+
+.vue-grid-item img {
+  pointer-events: none;
+  user-select: none;
+}
+
+.vue-grid-item.cssTransforms {
+  transition-property: transform;
+}
+
+.vue-grid-item.resizing {
+  z-index: 1;
+  will-change: width, height;
+}
+
+.vue-grid-item.react-draggable-dragging {
+  transition: none;
+  z-index: 3;
+  will-change: transform;
+}
+
+.vue-grid-item.dropping {
+  visibility: hidden;
+}
+
+.vue-grid-item.react-grid-placeholder {
+  background: rgb(167, 165, 165);
+  opacity: 0.2;
+  transition-duration: 100ms;
+  z-index: 2;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -o-user-select: none;
+  user-select: none;
+}
+
+.vue-grid-item > .vue-resizable-handle {
+  z-index: 500;
+}
+
+
+.ro-template-board-body-implwidget-shortcutMenu {
+  z-index: 10
+}

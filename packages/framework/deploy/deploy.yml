@@ -1,0 +1,77 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: tra-lease-web-vue
+  name: tra-lease-web-vue
+  namespace: vue   #一定要写名称空间
+spec:
+  progressDeadlineSeconds: 600
+  replicas: 1
+  selector:
+    matchLabels:
+      app: tra-lease-web-vue
+  strategy:
+    rollingUpdate:
+      maxSurge: 50%
+      maxUnavailable: 50%
+    type: RollingUpdate
+  template:
+    metadata:
+      labels:
+        app: tra-lease-web-vue
+    spec:
+      imagePullSecrets:
+        - name: aliyun-docker-hub  #提前在项目下配置访问阿里云的账号密码
+      containers:
+        - image: $REGISTRY/$ALIYUNHUB_NAMESPACE/tra-lease-web-vue:SNAPSHOT-$BUILD_NUMBER
+          #         readinessProbe:
+          #           httpGet:
+          #             path: /actuator/health
+          #             port: 8080
+          #           timeoutSeconds: 10
+          #           failureThreshold: 30
+          #           periodSeconds: 5
+          imagePullPolicy: Always
+          name: tra-lease-web-vue
+          ports:
+            - containerPort: 80
+              protocol: TCP
+          # resources:
+          #   limits:
+          #     cpu: 300m
+          #     memory: 600Mi
+          terminationMessagePath: /dev/termination-log
+          terminationMessagePolicy: File
+          volumeMounts:
+            - name: config-volume
+              mountPath: /etc/nginx/nginx.conf
+              subPath: nginx.conf
+      volumes:
+        - name: config-volume
+          configMap:
+            name: nginx-tralease-conf
+            items:
+              - key: nginx.conf
+                path: nginx.conf
+      dnsPolicy: ClusterFirst
+      restartPolicy: Always
+      terminationGracePeriodSeconds: 30
+---
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: tra-lease-web-vue
+  name: tra-lease-web-vue
+  namespace: vue
+spec:
+  ports:
+    - name: http
+      port: 80
+      protocol: TCP
+      targetPort: 80
+  selector:
+    app: tra-lease-web-vue
+  sessionAffinity: None
+  type: ClusterIP

@@ -1,0 +1,16 @@
+**/node_modules/**
+**/mock/**
+**/static/**
+**/config/**
+**/bin/**
+**/bulid/**
+*.json
+package-lock.json
+package.json
+vite.config.js
+postcss.config.js
+changelog-option.js
+auto-imports.d.ts
+.eslintrc.js
+.prettierrc.json
+/public

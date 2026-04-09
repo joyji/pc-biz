@@ -1,0 +1,30 @@
+import {rest} from "@amix/components";
+
+export const getRequestURL = rest.getRequestURL;
+export const getLocationURL = rest.getLocationURL;
+export const unserializeURLParam = rest.unserializeURLParam;
+export const parseURL = rest.parseURL;
+export const serializeParam = rest.serializeParam;
+export const restAjax = rest.restAjax;
+export const restAjaxRsa = rest.restAjaxRsa;
+export const restAjaxPlain = rest.restAjaxPlain;
+export const restBpmnAjaxPlain = rest.restBpmnAjaxPlain;
+export const restAjaxEncrypt = rest.restAjaxEncrypt;
+export const ajaxDownloadFile = rest.ajaxDownloadFile;
+export const getForWeb = rest.getForWeb;
+export const postForWeb = rest.postForWeb;
+export const get = rest.get;
+export const post = rest.post;
+export const put = rest.put;
+export const del = rest.del;
+export const getCommon = rest.getCommon;
+export const postCommon = rest.postCommon;
+export const getBpmn = rest.getBpmn;
+export const postRsa = rest.postRsa;
+export const getPlain = rest.getPlain;
+export const postPlain = rest.postPlain;
+export const getEncrypt = rest.getEncrypt;
+export const postEncrypt = rest.postEncrypt;
+export const download = rest.download;
+export const getAuditConfig = rest.getAuditConfig;
+

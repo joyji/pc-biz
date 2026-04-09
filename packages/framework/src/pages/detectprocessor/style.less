@@ -1,0 +1,81 @@
+.detectorAnchor {
+    position: absolute;
+    right: 34px;
+    top: 260px;
+    z-index: 10;
+
+    .innerContainer {
+        display: flex;
+        align-items: center;
+        position: relative;
+    }
+
+    .innerNotify {
+        position: absolute;
+        top: 50%;
+        right: 0;
+        bottom: 0;
+        width: 240px;
+        min-height: 110px;
+        padding: 5px 10px;
+        background-color: #fff;
+        box-shadow: 1px 1px 2px 1px rgba(0, 0, 0, 0.2);
+        transition: all ease 0.8s;
+    }
+
+    .innerCard {
+        position: absolute;
+        right: 0;
+        top: 40px;
+        width: 26px;
+        height: 40px;
+        line-height: 36px;
+        font-size: 20px;
+        background: #8A8A8A;
+        color: #fff;
+        text-align: center;
+        border-radius: 3px;
+        transition: all 0.8s ease;
+    }
+}
+
+.innerCardbox {
+    display: flex;
+    flex-direction: column;
+
+    .innerCardboxHeader {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 10px;
+        font-size: 16px;
+
+        .tip {
+            font-size: 20px;
+            color: orange;
+        }
+    }
+
+    .innerCardboxSpin {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .success {
+        width: 80px;
+        height: 80px;
+        margin: 5px auto;
+    }
+
+    .link {
+        display: block;
+        padding: 3px 0;
+        margin-left: 25px;
+        width: 140px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        color: #337FFF;
+    }
+}

@@ -1,0 +1,31 @@
+<template>
+  <component :is='render'></component>
+</template>
+<script lang="jsx" setup>
+
+
+const props = defineProps(['param'])
+const attrs = useAttrs()
+const _this = getCurrentInstance().proxy;
+_this.childWindow = {};
+
+
+const formReady = (volist) => {
+  _this.volist = volist;
+}
+
+
+const render = () => {
+  return <div>
+    <DataTable
+        dataFormId="configuration-SupplierBlackOperateLog"
+        formReady={formReady}
+        closeSelection="true"
+    />
+  </div>;
+}
+
+</script>
+<style lang='less'>
+//@import "./style/index.less";
+</style>

@@ -1,0 +1,152 @@
+.modal {
+  width: 90%;
+  float: left;
+  margin-left: 5%;
+
+  &-item {
+    width: 100%;
+    float: left;
+    min-height: 22px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+
+    &-label {
+      a {
+        color: red;
+        float: left;
+        line-height: 24px;
+      }
+
+      span {
+        float: left;
+        line-height: 24px;
+        padding-left: 10px;
+      }
+    }
+  }
+}
+
+.menuBtn {
+  display: flex;
+  margin: 0 5px;
+  height: 60px;
+  padding: 15px;
+  align-items: center;
+  justify-content: space-between;
+  // background-color: #f5f5f5;
+  &-Item {
+    display: inline-block;
+    margin-right: 10px;
+    // font-size: 13px;
+    // }
+    Button {
+      // margin-left: 10px;
+      font-size: 13px;
+    }
+
+    &-Search {
+      .ant-input {
+        background: #f1f2f4;
+        border-radius: 33px;
+      }
+    }
+  }
+
+  &-rightItem {
+    span {
+      font-size: initial;
+      font-weight: bold;
+    }
+  }
+}
+
+
+.openFile {
+  text-align: center;
+
+  &-text {
+    text-align: center;
+    font-size: 15px;
+
+    span {
+      margin-left: 15px;
+    }
+  }
+
+  &-button {
+    text-align: center;
+    margin-top: 20px;
+
+    Button {
+      margin-left: 10px;
+    }
+  }
+}
+
+.file-upload {
+  position: fixed;
+  z-index: 20;
+  right: 15px;
+  bottom: 15px;
+  width: 520px;
+}
+
+.file-panel {
+  background-color: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 7px 7px 0 0;
+  -webkit-box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.file-title {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  height: 40px;
+  line-height: 40px;
+  padding: 0 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.file-item {
+  position: relative;
+  height: 49px;
+  line-height: 49px;
+  overflow: hidden;
+  border-bottom: 1px solid #cdcdcd;
+  display: flex;
+}
+
+.notshow {
+  display: none;
+}
+
+.fileName {
+  Button {
+    display: inline-block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    word-break: break-all;
+    width: 240px;
+    text-align: left;
+  }
+
+  // span{
+  //     display: inline-block;
+  //     overflow:hidden;
+  //     text-overflow:ellipsis;
+  //     white-space:nowrap;
+  //     -webkit-line-clamp: 1;
+  //     -webkit-box-orient: vertical;
+  //     word-break: break-all;
+  //     width: 240px;
+  //     text-align: left;
+  //     position: absolute;
+  //     top: 1px;
+  // }
+
+}

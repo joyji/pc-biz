@@ -1,0 +1,82 @@
+<template>
+  <component :is="render{componentName}"></component>
+</template>
+<script lang="jsx" setup>
+
+
+const _this = getCurrentInstance().proxy;
+
+const formReady = (formList) => {
+  formList.addButton([
+    {
+      name: langData.base.appframe.showCase.append,
+      type: 'primary',
+      icon: 'Icon-Btn-Add-2',
+      onClick: () => addRows()
+    },
+    {
+      name: langData.base.appframe.showCase.saveAll,
+      type: 'primary',
+      icon: 'save',
+      onClick: () => savePage()
+    },
+    {
+      name: langData.base.appframe.showCase.saveSelected,
+      type: 'primary',
+      icon: 'save',
+      onClick: () => saveSelectedRows(),
+      selectBind: true
+    },
+    {
+      name: langData.base.appframe.showCase.deleteSelected,
+      danger: true,
+      icon: 'Icon-Btn-Delete1',
+      onClick: () => deleteSelectedRows(),
+      selectBind: true
+    }
+  ])
+}
+const dataReady = (dataList) => {
+  _this.dataList = dataList
+}
+
+const savePage = () => {
+  _this.dataList.saveData()
+      .then(() => {
+        _this.$Message.success(langData.base.appframe.showCase.saveSuccess)
+      })
+}
+
+const saveSelectedRows = () => {
+  const dataList = _this.dataList.getSelectedRows()
+  _this.dataList.saveData(dataList)
+      .then(() => {
+        _this.$Message.success(langData.base.appframe.showCase.saveSuccess)
+      })
+}
+
+const deleteSelectedRows = () => {
+  const dataList = _this.dataList.getSelectedRows()
+  _this.dataList.deleteRows(dataList)
+}
+
+const addRows = () => {
+  _this.dataList.addRow({})
+}
+const render{componentName} = () => {
+  return (
+      <EditTable
+          dataFormId="system-MenuList"
+          dataReady={dataReady}
+          formReady={formReady}
+          selectionType="multiple"
+          editMode={true}
+          majorKey='id'
+      />
+  )
+}
+
+</script>
+<style lang="">
+
+</style>

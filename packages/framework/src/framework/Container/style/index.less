@@ -1,0 +1,218 @@
+@import "../../../style/index.less";
+
+.@{prefix}-not-found-container {
+  text-align: center;
+
+  &-content {
+    height: 24px;
+    font-size: 18px;
+    font-family:  "Microsoft YaHei", "Segoe UI", Arial, "Pingfang SC", sans-serif;
+    color: rgba(0, 0, 0, 0.85);
+    line-height: 24px;
+    margin-bottom: 4px;
+  }
+
+  &-contentRefresh {
+    height: 18px;
+    font-size: 13px;
+    font-family:  "Microsoft YaHei", "Segoe UI", Arial, "Pingfang SC", sans-serif;
+    color: rgba(0, 0, 0, 0.65);
+    line-height: 18px;
+    margin-bottom: 26px;
+  }
+
+  &-contentBtn {
+    margin-bottom: 20px;
+  }
+
+  // &-content {
+  //   display: flex;
+  //   flex-direction: column;
+  //   &-header {
+  //     text-align: center;
+  //     color: #000;
+  //   }
+  //   &-back {
+  //     font-size: 15px;
+  //     cursor: pointer;
+  //     text-align: center;
+  //     color: #B7D0E4;
+  //   }
+  // }
+}
+
+.@{prefix}-error-page-container {
+  text-align: center;
+
+  &-img {
+    margin: auto;
+    width: 120px;
+    height: 120px;
+    background: url("error.png") no-repeat;
+    margin-bottom: 32px;
+  }
+
+  &-content {
+    height: 24px;
+    font-size: 18px;
+    font-family:  "Microsoft YaHei", "Segoe UI", Arial, "Pingfang SC", sans-serif;
+    color: rgba(0, 0, 0, 0.85);
+    line-height: 24px;
+    margin-bottom: 4px;
+  }
+
+  &-contentRefresh {
+    height: 18px;
+    font-size: 13px;
+    font-family:  "Microsoft YaHei", "Segoe UI", Arial, "Pingfang SC", sans-serif;
+    color: rgba(0, 0, 0, 0.65);
+    line-height: 18px;
+    margin-bottom: 26px;
+  }
+
+  &-contentBtn {
+    margin-bottom: 20px;
+  }
+
+  // &-content {
+  //   color: #B8B7BC;
+  //   &-message {
+  //     display: flex;
+  //     flex-direction: row;
+  //     span {
+  //       font-weight: bold;
+  //       font-size: 16px;
+  //     }
+  //     ul li {
+  //       font-weight: bold;
+  //     }
+  //   }
+  //   &-opt {
+  //     margin-top: 20px;
+  //     margin-left: 80px;
+  //     span {
+  //       user-select: none;
+  //       border: solid #E3E3E3 1px;
+  //       padding: 5px 20px;
+  //       &:hover {
+  //         cursor: pointer;
+  //       }
+  //     }
+  //     span + span {
+  //       margin-left: 20px;
+  //     }
+  //   }
+  // }
+}
+
+.ant-confirm-warning .ant-confirm-body > .anticon,
+.ant-confirm-confirm .ant-confirm-body > .anticon:before {
+  color: #FF0000;
+}
+
+.@{prefix}-container-other {
+  //overflow: auto;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.@{prefix}-container-other-nav-tree {
+  display: flex;
+  flex-direction: row;
+  // padding-top: 6px;
+  background: #f4f5f9
+}
+
+.@{prefix}-container-display {
+  display: flex;
+  flex-direction: row;
+
+  &-border {
+    position: fixed;
+    top: 48px;
+    width: 100%;
+    height: 1px;
+    background: rgba(0, 0, 0, 0.25);
+    z-index: 10;
+  }
+}
+
+.compose-containerv3 {
+  overflow: auto;
+}
+
+.compose-containerv2 {
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
+
+.compose-container {
+  overflow-x: hidden !important;
+  width: 100% !important;
+  height: calc(100vh - 97px);
+  overflow-y: auto;
+}
+#app>div>.compose-container{
+  height:100vh;
+}
+.seeMore {
+  color: rgb(91, 182, 235);
+  padding: 3px;
+  text-align: right;
+  margin-top: 5px;
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.title {
+  font-size: 13px;
+  color: rgb(31, 30, 30);
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.cont {
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: rgb(150, 150, 150);
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+form .ant-input-group-wrapper {
+  vertical-align: middle;
+}
+
+.ant-notification-notice {
+  margin-bottom: 0px !important;
+}
+
+.notifiTitle {
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.infoLength {
+  margin-left: 10px;
+  width: 15px;
+  height: 15px;
+  line-height: 15px;
+  text-align: center;
+  display: block;
+  border-radius: 50%;
+  background-color: rgb(248, 80, 80);
+  color: #fff;
+  font-size: 12px;
+  font-weight: normal !important;
+}

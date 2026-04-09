@@ -1,0 +1,28 @@
+.icon-demo-list{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100px;
+    text-align: center;
+    cursor: pointer;
+ 
+    &:hover{
+        background-color: rgb(24,144,255);
+        color: white;
+        .icon-demo-list-icon{
+         font-size: 46px;
+        }
+    }
+    .icon-demo-list-icon{
+        font-size: 36px;
+        margin-bottom: 5px;
+        transition:font-size 0.3s;
+    }
+    .icon-demo-list-text{
+        font-size: 12px;
+        word-break: break-all;
+        height: 50px;
+    }
+ }

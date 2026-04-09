@@ -1,0 +1,90 @@
+{
+	"addButton": {
+		"prefix": [
+			"addButton",
+			"voList.addButton",
+			"_this.voList.addButton"
+		],
+		"body": [
+			"_this.voList.addButton(",
+			"    [",
+			"      {",
+			"        name: '${1:按钮名称}',",
+			"        type: 'primary',",
+			"        icon: '${3:图标}',",
+			"        onClick: () => {${4:/* 点击事件处理 */}}",
+			"      }",
+			"    ]",
+			"  )"
+		],
+		"description": "Amix 添加按钮"
+	},
+	"$openModal": {
+		"prefix": [
+			"openModal",
+			"$openModal",
+			"_this.$openModal"
+		],
+		"body": [
+			" _this.$openModal(<DetailInfo/>, {",
+			"    title: '${1:弹窗标题}',",
+			"    defaultButton: true,",
+			"    ...props,",
+			"    onOk: (modal, component) => {",
+			"      component.save((errors, values) => {",
+			"        if (!errors) {",
+			"          modal.close()  // 请求成功处理",
+			"        }",
+			"      })",
+			"    },",
+			"    refresh:() => {/* 保存后刷新处理 */}",
+			"  })"
+		],
+		"description": "Amix 打开弹窗"
+	},
+	"$rest": {
+		"prefix": [
+			"rest",
+			"$rest",
+			"_this.$rest",
+			"_this.$rest.post"
+		],
+		"body": [
+			"_this.$rest.post('url', /* 请求参数 */{})",
+			"        .then(res => {",
+			"          if (res) {",
+			"              _this.$Message.success(langData.base.appframe.common.saveSuccess) // 请求成功提示",
+			"          } else {",
+			"              _this.$Message.error(langData.base.appframe.common.saveFailed) // 请求失败提示",
+			"          }",
+			"        })",
+			"        .catch(error => {",
+			"            /* 处理异常 *//",
+			"        })"
+		],
+		"description": "Amix 发起请求"
+	},
+	"TreeTable": {
+		"prefix": [
+			"TreeTable",
+			"<TreeTable"
+		],
+		"body": [
+			"<TreeTable",
+			"    pageSize={30}",
+			"    dataFormId=\"system-MenuList\"",
+			"    keyAttribute=\"id\"",
+			"    parentAttribute=\"parentMenu\"",
+			"    toggleAttribute=\"id\"",
+			"    formReady={formReady}",
+			"    // 是否默认展开全部",
+			"    expandAll",
+			"    // 关闭点击单元格收起",
+			"    toggleAttributeCell={false}",
+			"    isTreeSelected={true}",
+			"    selectionType={'multiple'}",
+			"/>"
+		],
+		"description": "TreeTable"
+	}
+}

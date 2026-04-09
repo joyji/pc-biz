@@ -1,0 +1,252 @@
+
+@import "../../../../../../../../src/style/index.less";
+
+.@{prefix}-approval-box {
+  display: flex;
+  width: 100%;
+
+  &-leftBox {
+
+    width: 50px;
+    min-width: 50px;
+    padding-top: 26px;
+    // margin-bottom: 3px;
+    position: relative;
+
+    //左侧竖线
+    &:after {
+      position: absolute;
+      width: 1px;
+      content: '';
+      height: 100%;
+      left: 24px;
+      top: 6px;
+      border: 1px solid #E5E6EB;
+      z-index: 2;
+    }
+
+    &-profile {
+     display: none;
+      width: 36px;
+      height: 36px;
+      box-sizing: content-box;
+      position: absolute;
+      background: #F1F1F1;
+      border-radius: 50%;
+      border: 1px solid #C9C9C9;
+      overflow: hidden;
+      z-index: 3;
+    }
+ 
+
+    // &:after {
+    //   position: absolute;
+    //   width: 1px;
+    //   content: '';
+    //   height: 100%;
+    //   left: 18px;
+    //   top: 0px;
+    //   border: 1px solid #C9C9C9;
+    //   z-index: 2;
+    // }
+
+    // &-profile {
+    //   width: 36px;
+    //   height: 36px;
+    //   box-sizing: content-box;
+    //   position: absolute;
+    //   background: #F1F1F1;
+    //   border-radius: 50%;
+    //   border: 1px solid #C9C9C9;
+    //   overflow: hidden;
+    //   z-index: 3;
+    // }
+  }
+
+
+  &-rightBox {
+    width: calc(100% - 52px);
+    font-size: 13px;
+    margin-bottom: 3px;
+
+    &-header {
+      padding-left: 0px;
+      margin: 32px 0 15px 0;
+      height: 18px;
+      font-family: MicrosoftYaHei;
+      color: #0F56D5 ;
+      line-height: 18px;
+      font-weight: bold;
+    }
+
+    &-body {
+     background: rgba(148,191,255,0.1);
+      min-height: 77px;
+      position: relative;
+      padding-top: 16px;
+
+       //审批节点的圆圈
+       &:before{
+        position: absolute;
+        width: 14px;
+        content: '';
+        height: 14px;
+        left: -14px;
+        top: -7px;
+        border: 2px solid #E5E6EB;
+        z-index: 4;
+        border-radius: 50%;
+        background: #fff;
+      }
+
+       //审批节点的横线
+      &:after{
+        position: absolute;
+        width: calc(100% + 38px);
+        content: '';
+        height: 1px;
+        left: -38px;
+        top: 0;
+        border: 1px solid #E5E6EB;
+        z-index: 3;
+      }
+
+      &-title {
+        height: 18px;
+        font-family: MicrosoftYaHei;
+        color: rgba(0, 0, 0, 0.9);
+        font-weight: bold;
+        line-height: 18px;
+        padding-left: 18px;
+      }
+
+      &-tip {
+        margin-left: 5px;
+        background: var(--primary);
+        border-radius: 4px;
+        color: white;
+        height: 22px;
+        padding: 3px 8px;
+        font-family: MicrosoftYaHei;
+        line-height: 16px;
+        font-size: 12px;
+
+         //正常提交、跳转、转他人处理
+         &.completed, &.forward,&.deliverTo{
+            color: #52C41A !important;
+            border: 1px solid #52C41A !important;
+            background: #F6FFED !important;
+          }
+
+          //退回、作废、撤回、驳回、退回修改、流程否决
+          &.backfront, &.abolished,&.retrieve,&.backorigin,&.backtrack, &.reject{
+            color: #FF4D4F !important;
+            border: 1px solid #FF4D4F !important;
+            background: #FFF1F0 !important;
+          }
+        
+           //征求他人意见、反馈意见
+           &.takeAdvice,&.feedback{
+            color: #1677FF !important;
+            border: 1px solid #1677FF !important;
+            background: #E6F4FF !important;
+          }
+         
+           //邮件传阅
+           &.notify{
+            color: #FAAD14 !important;
+            border: 1px solid #FAAD14 !important;
+            background: #FFFBE6 !important;
+          }
+      }
+
+      &-time {
+        float: right;
+        // width: 138px;
+        height: 22px;
+        font-size: 13px;
+        font-family: MicrosoftYaHei;
+        color: rgba(0, 0, 0, 0.5);
+        line-height: 18px;
+        margin-right: 20px;
+        display: flex;
+        align-items: center;
+
+        .timer{padding-left: 15px;}
+      }
+
+      //第二层级的node ,增加缩进层次
+      .node {
+        .node {
+          padding-left: 20px ;
+          background: url(./linebreak.png) no-repeat;
+          background-size: 14px 14px;
+          background-position: 22px 4px;
+        }
+      }
+      // .node:nth-child(2){
+      //   padding-left: 20px ;
+      //   background: url(./linebreak.png) no-repeat;
+      //   background-size: 14px 14px;
+      //   background-position: 22px 4px;
+      // }
+      // .node:not(:first-child){
+      //   padding-left: 20px;
+      // }
+
+      &-content {
+        padding: 9px 20px 18px 18px;
+        
+        .txt{
+            color: rgba(0, 0, 0, 0.90);
+            font-weight: bold;
+            .val {
+              font-weight: normal;
+            }
+        }
+        .txt:first-child,.txt:nth-child(2){
+          min-width: 150px;
+        }
+        .txt:nth-child(3){
+          width: calc(100% - 400px);
+          word-break: break-all;
+          // 文本两端对齐
+          text-align: justify;
+        }
+
+        .val{
+            color: rgba(0, 0, 0, 0.90);
+            padding-right: 24px;
+        }
+
+        &-noreply {
+          color: red
+        }
+        &-message{
+          display: flex;
+          color: rgba(0, 0, 0, 0.90);
+          font-weight: bold;
+          .val {
+            font-weight: normal;
+            width: calc(100% - 80px);
+            word-break: break-all;
+            white-space: pre-wrap;
+          }
+        }
+      }
+    }
+  }
+
+  &-rightBox.active{
+
+    .ro-approval-box-rightBox-body{
+        //审批节点的圆圈
+        &:before{
+            border: 2px solid #0F56D5 !important;
+        }
+        &:after{
+            border: 1px solid #0F56D5 !important;
+        }
+    }
+ }
+}

@@ -1,0 +1,5 @@
+packages:
+  - packages/tools
+  - packages/framework
+  - packages/components
+  # - packages/docs

@@ -1,0 +1,35 @@
+@import "../../../style/index.less";
+
+.@{prefix}-input-left > input{
+  text-align: left;
+}
+.@{prefix}-input-center > input{
+  text-align: center;
+}
+.@{prefix}-input-right > input{
+  text-align: right;
+}
+.@{prefix}-inputNumber{
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin : 0;
+  }
+  input[type="number"]{
+    -moz-appearance: textfield;
+  }
+  &-diff{
+    background-color: #FFECE8 !important;
+    input{
+      background-color: #FFECE8 !important;
+
+    }
+  }
+  &-required{
+    background-color: #FFFCE8 !important;
+    input{
+      background-color: #FFFCE8 !important;
+
+    }
+  }
+}

@@ -1,0 +1,39 @@
+<template>
+  <div>
+    <component :is='render{componentName}'></component>
+  </div>
+</template>
+<script lang="jsx" setup>
+
+
+const _this = getCurrentInstance().proxy;
+
+const formReady = (voList) => {
+  _this.voList = voList
+  _this.voList.addButton([])
+}
+const render{componentName} = () => {
+  return (
+      <div>
+        <TreeTable
+            pageSize={30}
+            dataFormId=""
+            keyAttribute="id"
+            parentAttribute="parentMenu"
+            toggleAttribute="id"
+            formReady={formReady}
+            // 是否默认展开全部
+            expandAll
+            // 关闭点击单元格收起
+            toggleAttributeCell={false}
+            isTreeSelected={true}
+            selectionType={'multiple'}
+        />
+      </div>
+  )
+}
+
+</script>
+<style lang="">
+
+</style>

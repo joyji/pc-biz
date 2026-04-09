@@ -1,0 +1,17 @@
+_this.voList.addButton(
+  [{
+    name: langData.base.appframe.system.add,
+    type: 'primary',
+    icon: 'Icon-Btn-Add-2',
+    onClick: () => {}
+  }, {
+    selectBind: true,
+    name: langData.base.appframe.system.detail,
+    onClick: () => {}
+  }, {
+    selectBind: true,
+    danger: true,
+    name: langData.base.appframe.system.delete,
+    onClick: () => {}
+  }]
+)

@@ -1,0 +1,13 @@
+{
+  "name": "dragSignXYByImg",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node build/server.js"
+  },
+  "devDependencies": {
+    "express": "^4.16.3",
+    "morgan": "^1.9.0"
+  }
+}

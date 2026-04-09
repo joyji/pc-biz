@@ -1,0 +1,35 @@
+<template>
+  <component :is="renderTabs"></component>
+</template>
+
+<script lang="jsx" setup>
+import { Tabs } from '@amix/components';
+import Table1 from './Table1'
+import Table2 from './Table2'
+
+const _this = getCurrentInstance().proxy;
+
+const onTabChange = (key) => {
+  state.activeTabKey = key
+}
+
+
+const renderTabs = () => {
+  return (
+      <Tabs defaultActiveKey="1" onTabsChange={onTabChange} destroyInactiveTabPane={true}>
+        <Tabs.TabPane
+         tab="Tab1"
+         key="Tab1"
+        >
+          <Table1 />
+        </Tabs.TabPane>
+        <Tabs.TabPane
+         tab="Tab2"
+         key="Tab2"
+        >
+          <Table2/>
+        </Tabs.TabPane>
+      </Tabs>
+  )
+}
+</script>

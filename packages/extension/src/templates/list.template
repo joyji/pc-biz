@@ -1,0 +1,98 @@
+<template>
+  <component :is='_render{componentName}'></component>
+</template>
+
+<script lang="jsx" setup>
+import {componentName}Info from './{componentName}Info'
+
+
+const _this = getCurrentInstance().proxy;
+const props = defineProps({
+})
+
+const state = reactive({
+})
+
+const formReady = (voList) => {
+  _this.voList = voList
+  _this.voList.addButton(
+    [{
+      name: langData.base.appframe.system.add,
+      type: 'primary',
+      icon: 'Icon-Btn-Add-2',
+      onClick: add{componentName}
+    }, {
+      selectBind: true,
+      name: langData.base.appframe.system.detail,
+      onClick: edit{componentName}
+    }, {
+      selectBind: true,
+      danger: true,
+      name: langData.base.appframe.system.delete,
+      onClick: delete{componentName}
+    }]
+  )
+}
+
+const dataReady = (voList) => {
+};
+
+
+const add{componentName} = () => {
+  open{componentName}Modal(null, langData.base.appframe.system.addMenu)
+}
+
+const edit{componentName} = () => {
+  const menuId = _this.voList.getSelectedRows()[0].id
+  open{componentName}Modal(menuId, langData.base.appframe.system.editMenu)
+}
+
+const open{componentName}Modal = (id, title) => {
+  _this.$openModal(<{componentName}Info/>, {
+    title,
+    defaultButton: true,
+    ...props,
+    id,
+    onOk: (modal, component) => {
+      component.save{componentName}((errors, values) => {
+        if (!errors) {
+          modal.close()
+        }
+      })
+    },
+    refresh: tableRefresh
+  })
+}
+
+const delete{componentName} = () => {
+  const selectedRows = _this.voList.getSelectedRows()
+  _this.$Modal.confirm({
+    title: langData.base.appframe.system.deleteConfirm,
+    content: langData.base.appframe.system.areYouSureYouDeleteTheseInstitutions,
+    onOk: () => {
+      _this.voList.deleteRows(selectedRows)
+    },
+    onCancel() {
+
+    }
+  })
+}
+
+const tableRefresh = () => {
+  _this.voList.refresh()
+}
+
+const _render{componentName} = () => {
+  return (
+      <DataTable
+         dataFormId="system-MenuList"
+         formReady={formReady}
+         dataReady={dataReady}
+         params={{}}
+      />
+  )
+}
+</script>
+<style lang='less'>
+</style>
+

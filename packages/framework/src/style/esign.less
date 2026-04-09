@@ -1,0 +1,155 @@
+@import '../style/index.less';
+
+    .process_box {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+    
+        .all {
+        display: inline-block;
+        margin-right: 2px;
+        width: 145px;
+        height: 6px;
+        background-color: #eaeefb;
+        border-radius: 3px;
+        position: relative;
+        }
+    
+        .sel {
+        width: 25%;
+        display: inline-block;
+        height: 6px;
+        position: absolute;
+        left: 0;
+        top: 0;
+        background-color: #1FD286;
+        border-radius: 3px;
+        }
+    }
+  
+  .spnStatus { 
+    font-weight: 400;
+    padding: 2px 8px 3px;
+  
+    &.undo {
+      color: #eda617;
+    }
+    &.unSign {
+      color: #999;
+    }
+    &.signing {
+      color: #00a1e9;
+    }
+    &.signed {
+      color: #1FD286;
+    }
+  }
+
+.signAs {
+    .row {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+    .stateY {
+      margin-right: 4px;
+      background: url("./../../public/img/svg/state-y.svg") no-repeat; 
+      background-size: 18px 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+    }
+    .stateN {
+      margin-right: 4px;
+      background: url("./../../public/img/svg/state-n.svg") no-repeat; 
+      background-size: 18px 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+    }
+    .spnRole {
+      display: inline-flex;
+      align-items: center;
+      text-align: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+      text-align: center;
+      background: #fff;
+      font-size: 12px;
+      text-decoration: underline;
+      margin-right: 5px;
+    }
+    .bg1 {
+      border: 1px solid #00a1e9;
+      color: #00a1e9;
+    }
+    .bg2 {
+      border: 1px solid #1FD286;
+      color: #1FD286;
+    }
+    .bg3 {
+      border: 1px solid #eda617;
+      color: #eda617;
+    }
+    .bg4 {
+      border: 1px solid #537dc8;
+      color: #537dc8;
+    }
+}
+  
+ .spnViewHistory {
+    color: #003399;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .ant-table-cell.ant-table-cell-fix-right {
+    background-color: #fff;
+}
+/* 签署方视角 */
+.ro-custTable {   
+   position: relative;
+
+   .ro-custTabs {
+      position: absolute;
+      right: 0;
+      color: black;
+      z-index: 3;
+      padding: 6px 24px;
+    
+      .ro-tabBox{
+        background: #F2F3F5;
+        border-radius: 2px;
+        height: 30px;
+        line-height: 30px;   
+        width: 174px; 
+        display: flex;
+        justify-content: center;
+        padding: 2px 5px;
+        align-items: center;
+        cursor: pointer;
+      }
+      .ro-tabBox span{
+        text-align: center;
+      }
+      .ro-tabBox span:first-child{
+        width:74px;
+      }
+      .ro-tabBox span:last-child{
+        width:90px;
+      }
+      .ro-tabBox span.active{
+        background: #0F56D5;
+        border-radius: 2px;
+        color: #fff;
+      }
+   }
+}

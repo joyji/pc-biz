@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>加载</title>
+    <defs>
+        <pattern id="pattern-1" width="100%" height="100%" patternUnits="objectBoundingBox">
+            <use xlink:href="#image-2"></use>
+        </pattern>
+        <image id="image-2" width="16" height="16" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAAEAAAAAA0VXHyAAACHUlEQVQ4ET2TzZETQQyFX2v8g721VVtQe6BqUyAAboTAhXzIhAA2CXLgRAJwAQ4sGHumu8X3egy2NW2rpaenJ7no7ecPkiYpsbJR0UaZW86tsnBiyt3q4z7xj3jiyOGhhvEq10cGSZ2EHO5MX2AlRpHCmYVi3QX/ATj2CpAEOKgIEN5+FUAHAInpyh0ziAZAJdiBa3hxRVfJDtCKnDKoq5oxbdLK2gYAJSuUOkkkQHswHm3gH224OpXRRfQ/NLFmq26IUhYYUHFoYRCoQyIJcBuDjXY49iRz/hcRUFMpWgiiie5KVQrQcxU2deC7Kx8JOZLgifge8CjkeixpAH/GYxVMZxj8GX7lK87nGPSdTFw6duhrMWJGHNyBh9N6WMCgNemTyu696vxDP78serptun1K3b9JPT5y/S5h0K2B4VYhTb8IUJ1A/c6avNCG1g8PJ939WtRfNp2/Nr1+SO0/AuBKrqje1dGgBJYXqJzUAxZoEPWoA2R/72ftiO/fmu7um7bNDMYUzN3COdnUL8MfBmYn1FnlS9PNMyLmoqk0RW9qhwZsZ95BMgABQHfv+AImYxdbaDNNWioiwtLtzEytVxqfPUaPDsRhLNVYLNC7FwttguAabCIgScHOcu08WcaoxVMwdRLS4l2BvFTTBP2KuMRFpQ1AGhvZG74zP28A4RiVnaxrGxZ0CgS9/hsHVViE/2Bt4o5zwyJVdmKa/gLmfhPKU54L7wAAAABJRU5ErkJggg=="></image>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="加载">
+            <rect id="Rectangle" opacity="0" x="0" y="0" width="16" height="16"></rect>
+            <circle id="Oval" stroke="url(#pattern-1)" stroke-width="2.22222222" cx="8.11111111" cy="8.11111111" r="6.11111111"></circle>
+        </g>
+    </g>
+</svg>

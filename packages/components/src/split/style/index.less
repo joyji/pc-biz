@@ -1,0 +1,52 @@
+#split-content{
+    display: flex;
+    flex-direction: row;
+    width: calc(~"100% - 10px");
+    align-self: baseline;
+    flex-grow: 1;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+    &-leftCard{
+        min-width:0%;
+        max-width:98%;
+        float:left;
+        height:100%;
+        margin-left:1%;
+    }
+    .split-content-line{
+        width:2%;
+        // height:90%;
+        float:left;
+        cursor:col-resize;
+        text-align:center;
+        .splitLine{
+            width:100%;
+            height:42%;
+            .line{
+                height:100%;
+                width:10px;
+                border-left:2px solid #e8e8e8;
+                margin-left:49%;
+            }
+        }
+        
+        .dragWrapper{
+            width: 18px;
+            height: 33px;
+            margin-top:7px;
+            padding-top:3px;
+            margin-left:calc( 49% - 9px );
+            background: #FFFFFF;
+            .dragD{
+                width: 5px;
+                height: 1px;
+                margin:3px 6px;
+                background: #C9C9C9;
+            }
+        }
+    }
+}
+
+

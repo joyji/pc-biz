@@ -1,0 +1,32 @@
+<template>
+  <component :is='_render{componentName}'></component>
+</template>
+
+<script lang="jsx" setup>
+import LeftTable from './LeftTable'
+import RightTable from './RightTable'
+
+
+const _this = getCurrentInstance().proxy;
+const props = defineProps({
+})
+
+const state = reactive({
+})
+
+const _render{componentName} = () => {
+  return (
+      <Row gutter={12}>
+        <Col span={12}>
+            <LeftTable />
+        </Col>
+        <Col span={12}>
+            <RightTable />
+        </Col>
+    </Row>
+  )
+}
+</script>
+<style lang='less'>
+</style>
+

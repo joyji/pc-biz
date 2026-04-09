@@ -1,0 +1,47 @@
+@import "../../../style/index.less";
+
+.@{prefix}-ad-container{
+  display: flex;
+  width: 100%;
+  margin-top: 6px;
+  flex-direction: column;
+  padding: 5px 20px;
+  border: 1px solid #EEE;
+  border-radius: 5px;
+  &-search {
+    width: 100%;
+    display: flex;
+    justify-content: space-between	;
+    flex-wrap: wrap;
+    padding: 5px 60px;
+    &-com {
+      display: flex;
+      flex-direction: row;
+      min-width: 395px;
+    }
+    &-label {
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-start;
+      align-items: center;
+      //min-width: 84px;
+      margin-right: 20px;
+      white-space: nowrap;
+    }
+    &-template {
+      display: flex;
+      flex-direction: column;
+      min-width: 395px;
+    }
+  }
+  &-btn {
+    display: flex;
+    justify-content: flex-end;
+    padding: 5px 55px;
+    border-top: 1px dashed #EEE;
+    width: 100%;
+    > button {
+      margin-right: 10px;
+    }
+  }
+}

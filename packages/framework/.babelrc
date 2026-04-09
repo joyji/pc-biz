@@ -1,0 +1,32 @@
+{
+  "presets": [
+    [
+      "@babel/env",
+      {
+        "targets": "> 0.25%, not dead"
+      }
+    ],
+    "@vue/cli-plugin-babel/preset",
+    [
+      "@babel/preset-react",
+      {
+        "runtime": "automatic",
+        "throwIfNamespace": false
+      }
+    ]
+  ],
+  "plugins": [
+    [
+      "@vue/babel-plugin-jsx",
+      {
+        "throwIfNamespace": false
+      }
+    ],
+    "@babel/plugin-syntax-jsx"
+  ],
+  "ignore": [
+    "lodash.js",
+    "BizCharts.js",
+    "data-set.js"
+  ]
+}

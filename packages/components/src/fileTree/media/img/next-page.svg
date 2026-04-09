@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>图标/下一张</title>
+    <g id="影像预览页2.0" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="预览页-图片" transform="translate(-334.000000, -52.000000)" stroke="#8F9DCA">
+            <g id="Group-11" transform="translate(334.000000, 52.000000)">
+                <rect id="Rectangle" x="0.5" y="0.5" width="15" height="15"></rect>
+                <polyline id="Path" stroke-linecap="square" stroke-linejoin="round" transform="translate(8.750000, 8.000000) scale(-1, 1) translate(-8.750000, -8.000000) " points="10.5 4.5 7 8 10.5 11.5"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>

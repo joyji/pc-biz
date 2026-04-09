@@ -1,0 +1,33 @@
+<template>
+  <component :is='_render{componentName}'></component>
+</template>
+
+<script lang="jsx" setup>
+import TopTable from './TopTable'
+import BottomTable from './BottomTable'
+
+
+const _this = getCurrentInstance().proxy;
+const props = defineProps({
+})
+
+const state = reactive({
+})
+
+const _render{componentName} = () => {
+  return (
+    <>
+      <Row>
+          <TopTable />
+      </Row>
+      <Row>
+          <BottomTable />
+      </Row>
+    </>
+      
+  )
+}
+</script>
+<style lang='less'>
+</style>
+

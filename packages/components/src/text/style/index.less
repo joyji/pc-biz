@@ -1,0 +1,46 @@
+@import "../../../style/index.less";
+
+.@{prefix}-input-left > input{
+  text-align: left;
+}
+.@{prefix}-input-center > input{
+  text-align: center;
+}
+.@{prefix}-input-right > input{
+  text-align: right;
+}
+
+.@{prefix}-input-allowclear {
+  input {
+    height: 100% !important;
+  }
+}
+
+.@{prefix}-info-readOnly-input{
+  border-radius: 3px;
+  overflow: hidden;
+  white-space: nowrap;
+  
+  border:0.8px solid rgb(217, 217, 217);
+
+  .ant-input-group-addon{
+    display: table-cell;
+    width: 1px;
+    white-space: nowrap;
+    vertical-align: middle;
+    position: relative;
+    padding: 0 11px;
+    color: rgba(0, 0, 0, 0.88);
+    font-weight: normal;
+    font-size: 13px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.02);
+    border: 1px solid #d9d9d9;
+    border-radius: 2px;
+    transition: all 0.3s;
+    line-height: 1;
+  }
+}
+.@{prefix}-input-picker{
+  background-color: #FFFFFF !important;
+}

@@ -1,0 +1,13 @@
+_this.$openModal(<div>弹窗组件</div>, {
+    title: '弹窗标题',
+    width:'50%',
+    defaultButton: true,
+    onOk(modal, component, button) {
+        // component为弹窗内的组件实例
+        // 处理确定按钮的点击事件
+        modal.close()
+    },
+    onCancel(a, b) {
+        // 处理取消按钮的点击事件
+    }
+})

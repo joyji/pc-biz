@@ -1,0 +1,116 @@
+<!--
+ * @Author: rhuang
+ * @Date: 2022-02-21 14:57:54
+ * @LastEditTime: 2022-08-31 15:46:10
+ * @LastEditors: rhuang
+ * @Description:
+-->
+<!DOCTYPE html>
+<html lang='zh'>
+<head>
+  <meta charset='UTF-8'>
+  <title></title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /> 
+  <meta http-equiv="Pragma" content="no-cache" /> 
+  <meta http-equiv="Expires" content="0" />
+  <style type='text/css'>
+
+      .icon {
+          width: 1em;
+          height: 1em;
+          vertical-align: -0.15em;
+          fill: currentColor;
+          overflow: hidden;
+      }
+  </style>
+  <!--    <link rel="stylesheet" href="asset/imageview/viewer.min.css">-->
+  <!--    <link rel="stylesheet" href="asset/bpmn-js/diagram-js.css">-->
+  <!--    <link rel="stylesheet" href="asset/bpmn-js/bpmn-font/css/bpmn-embedded.css">-->
+  <link rel="stylesheet" href="asset/quill/vue-quill.snow.prod.css">
+  <!-- 以下prefetch 生产环境不起作用，无法加载资源文件
+  <link rel='prefetch' href="asset/g6.min.js" as='script'>
+  <link rel='prefetch' href="asset/jspdf.umd.min.js" as='script'>
+  <link rel='prefetch' href="asset/html2canvas.min.js" as='script'> -->
+  <script src='asset/vue.global.js'></script>
+  <script defer='defer' type='text/javascript' src='asset/antd/dayjs.min.js'></script>
+  <script defer='defer' type='text/javascript' src='asset/antd/customParseFormat.js'></script>
+  <script defer='defer' type='text/javascript' src='asset/antd/weekday.js'></script>
+  <script defer='defer' type='text/javascript' src='asset/antd/localeData.js'></script>
+  <script defer='defer' type='text/javascript' src='asset/antd/weekOfYear.js'></script>
+  <script defer='defer' type='text/javascript' src='asset/antd/weekYear.js'></script>
+  <script defer='defer' type='text/javascript' src='asset/antd/advancedFormat.js'></script>
+  <script defer='defer' type='text/javascript' src='asset/antd/quarterOfYear.js'></script>
+  <!-- <script defer="defer" type='text/javascript' src='asset/g6.min.js'></script> -->
+  <script defer="defer" type='text/javascript' src='asset/jspdf.umd.min.js'></script>
+  <script defer="defer" type='text/javascript' src='asset/html2canvas.min.js'></script>
+  <link rel='stylesheet' href='asset/antd/reset.css' />
+  <script defer='defer' type='text/javascript' src='asset/antd/antd.min.js'></script>
+  <link href='favicon.ico' mce_href='favicon.ico' rel='bookmark' type='image/x-icon' />
+  <link href='favicon.ico' mce_href='favicon.ico' rel='icon' type='image/x-icon' />
+  <link href='favicon.ico' mce_href='favicon.ico' rel='shortcut icon' type='image/x-icon' />
+  <script type='text/javascript' charset='utf-8' src='asset/i18n_title.js'></script>
+  <script defer src="asset/quill/vue-quill.global.prod.js"></script>
+  <!-- <script defer type='text/javascript' src='asset/jquery.min.js'></script> -->
+  <!-- <script defer type='text/javascript' src='asset/echarts.common.js'></script> -->
+
+
+<!-- 签章拖拽 -->
+<script type="text/javascript" src="asset/pdfseal/js/polyfill.min.js"></script>	 
+<script type="text/javascript" src="asset/pdfseal/js/es6-promise.auto.min.js"></script>
+<script type="text/javascript" src="asset/pdfseal/js/jquery-3.3.1.min.js" ></script>
+<script type="text/javascript" src="asset/pdfjs3.9/build/pdf.js"></script>
+<script type="text/javascript" src="asset/pdfseal/js/ui.js"></script> 	 			
+
+<!-- 语音外呼-->
+<script src="asset/zhaokun.cti.min.js"></script>
+</head>
+<style>
+    #loading {
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        -webkit-transition: all 1s;
+        -o-transition: all 1s;
+        transition: all 1s;
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+        flex-direction: column;
+    }
+</style>
+<body style='overflow: hidden;font-size: 13px;'>
+<script type='text/javascript' src='asset/less/less.min.js'></script>
+<div id='loading'>
+  <img id='loadingImg' src='loading.gif' style='opacity: 1'>
+</div>
+<div id='app' style='height: 100%;width: 100vw;'></div>
+<script type='module' src='/src/main.js'></script>
+<script type='text/javascript' src='asset/Math.js' defer></script>
+<script type='text/javascript' src='asset/string.js' defer></script>
+
+<script>
+  if (global === undefined) {
+    var global = window
+  }
+</script>
+</body>
+<!--<script defer type="text/javascript" src="asset/imageview/viewer.min.js"></script>-->
+<!--<script defer type="text/javascript" src="asset/pdf.worker.js.map"></script>-->
+ <script type='text/javascript' src='asset/@notadd/neditor/third-party/browser-md5-file.min.js' rel='prefetch'></script>
+ <script type='text/javascript' charset='utf-8' src='asset/@notadd/neditor/neditor.config.js' rel='prefetch'></script>
+ <script type='text/javascript' charset='utf-8' src='asset/@notadd/neditor/neditor.all.js' rel='prefetch'></script>
+<!--建议手动加在语言，避免在ie下有时因为加载语言失败导致编辑器加载失败-->
+<!--这里加载的语言文件会覆盖你在配置项目里添加的语言类型，比如你在配置项目里配置的是英文，这里加载的中文，那最后就是中文-->
+ <script type='text/javascript' charset='utf-8' src='asset/@notadd/neditor/neditor.service.js' rel='prefetch'></script>
+ <script type='text/javascript' charset='utf-8' src='asset/@notadd/neditor/i18n/zh-cn/zh-cn.js' rel='prefetch'></script>
+</html>

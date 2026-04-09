@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="12px" height="12px" viewBox="0 0 12 12" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 64 (93537) - https://sketch.com -->
+    <title>IconMessageNew</title>
+    <desc>Created with Sketch.</desc>
+    <g id="IconMessageNew" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M6,12 C2.6859375,12 0,9.3140625 0,6 C0,2.6859375 2.6859375,0 6,0 C9.3140625,0 12,2.6859375 12,6 C12,9.3140625 9.3140625,12 6,12 L6,12 Z" id="Path" fill="#0FBDA0" transform="translate(6.000000, 6.000000) scale(1, -1) translate(-6.000000, -6.000000) "></path>
+        <path d="M7.7,3 L8.3,3 C8.41045695,3 8.5,3.08954305 8.5,3.2 L8.5,8.8 C8.5,8.91045695 8.41045695,9 8.3,9 L7.6,9 C7.53704854,9 7.47777088,8.97036117 7.44,8.92 L4.5,5 L4.5,5 L4.5,8.8 C4.5,8.91045695 4.41045695,9 4.3,9 L3.7,9 C3.58954305,9 3.5,8.91045695 3.5,8.8 L3.5,3.2 C3.5,3.08954305 3.58954305,3 3.7,3 L4.4,3 C4.46295146,3 4.52222912,3.02963883 4.56,3.08 L7.5,7 L7.5,7 L7.5,3.2 C7.5,3.08954305 7.58954305,3 7.7,3 Z" id="Rectangle-Copy" fill="#FFFFFF"></path>
+    </g>
+</svg>

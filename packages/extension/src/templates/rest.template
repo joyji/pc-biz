@@ -1,0 +1,11 @@
+_this.$rest.post('url', {})
+        .then(res => {
+          if (res) {
+              _this.$Message.success(langData.base.appframe.common.saveSuccess)
+          } else {
+              _this.$Message.error(langData.base.appframe.common.saveFailed)
+          }
+        })
+        .catch(error => {
+            // 处理异常
+        })

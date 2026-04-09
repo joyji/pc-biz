@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="46px" height="45px" viewBox="0 0 46 45" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>风险模型结果报表</title>
+    <defs>
+        <linearGradient x1="1.40632229%" y1="0%" x2="94.4796839%" y2="95.7756917%" id="linearGradient-1">
+            <stop stop-color="#E3ECFF" offset="0%"></stop>
+            <stop stop-color="#A8C8FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#578DEE" offset="0%"></stop>
+            <stop stop-color="#0F56D5" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组" transform="translate(2.7511, 0)">
+            <g id="UI_icon_风险">
+                <rect id="矩形" fill="#000000" fill-rule="nonzero" opacity="0" x="0.903813464" y="0" width="36.1343284" height="36"></rect>
+                <path d="M32.7343242,5.12035714 L16.8578037,2.25 L0.981283189,5.12035714 C0.401240682,5.23819279 -0.0114415635,5.75212792 0.000241923885,6.34178571 L0.000241923885,16.2964286 C0.000241923885,30.3428571 16.8578037,36.45 16.8578037,36.45 C16.8578037,36.45 33.7153655,30.3428571 33.7153655,16.2964286 L33.7153655,6.34178571 C33.727049,5.75212792 33.3143667,5.23819279 32.7343242,5.12035714 Z M15.6318176,30.3428571 L18.7580822,20.5103571 L7.60160835,17.9453571 L18.0837899,5.91428571 L14.9575252,14.5253571 L26.0526998,17.0292857 L15.6318176,30.3428571 Z" id="形状" fill="url(#linearGradient-1)"></path>
+            </g>
+            <rect id="矩形" fill="url(#linearGradient-2)" x="19.8738806" y="22.5" width="20.7772388" height="20.7" rx="6"></rect>
+            <g id="图标/线性/设置" transform="translate(25.7457, 28.35)" stroke="#FFFFFF" stroke-linecap="round">
+                <g id="编组" transform="translate(-0, 0)">
+                    <line x1="0.451679104" y1="9" x2="0.451679104" y2="4.5" id="路径-2"></line>
+                    <line x1="8.58190299" y1="9" x2="8.58190299" y2="3.6" id="路径-2备份-3"></line>
+                    <line x1="3.16175373" y1="9" x2="3.16175373" y2="1.8" id="路径-2备份"></line>
+                    <line x1="5.87182836" y1="9" x2="5.87182836" y2="-9.90321887e-14" id="路径-2备份-2"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

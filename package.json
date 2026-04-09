@@ -1,0 +1,31 @@
+{
+  "name": "roface_vue",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "pnpm -r --filter=framework run dev",
+    "build": "pnpm -r --filter=framework run build",
+    "lint": "pnpm -r --filter=framework run lint",
+    "build:report": "pnpm -r --filter=framework run build:report",
+    "docs:dev": "pnpm -r --filter=docs run dev",
+    "docs:build": "pnpm -r --filter=docs run build",
+    "clean": "rimraf node_modules && rimraf packages/*/node_modules && rimraf pnpm-lock.yaml && pnpm store prune"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "rimraf": "^3.0.0"
+  },
+  "compilerOptions": {
+    "paths": {
+      "vue": [
+        "node_modules/vue"
+      ]
+    }
+  },
+  "dependencies": {
+    "flatted": "^3.3.3"
+  }
+}

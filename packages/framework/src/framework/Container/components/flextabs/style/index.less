@@ -1,0 +1,101 @@
+@import '../../../../../style/index.less';
+
+.@{prefix}-icon-reload {
+  text-align: center;
+  line-height: 31px;
+  font-size: 13px;
+  background: #fff;
+  // margin-right: 2px;
+  width: 36px;
+  &>span>svg{
+    color: rgba(0, 0, 0, 0.6);
+  }
+}
+
+.flex-tabs::before {
+  display: block;
+  width: 100%;
+  height: 2px;
+  content: '';
+  box-shadow: 0 2px 6px -1px rgba(0, 0, 0, 0.12);
+}
+
+// .flextabs-tabs:hover .flextabs-tabs-close {
+//   display: inline-block;
+// }
+
+.flextabs-tabs .flextabs-tabs-close {
+  display: inline-block;
+}
+
+.flextabs-tabs-close {
+  position: absolute;
+  top: 4.5px;
+  right: 3px;
+  width: 12px;
+  height: 12px;
+  line-height: 12px;
+  text-align: center;
+  margin-right: 3px;
+  display: none;
+  font-size: 13px;
+}
+
+// .close:hover {
+//   background: rgba(255, 255, 255, 0.1);
+//   border-radius: 50%;
+// }
+
+// .active-close:hover {
+//     background: rgba(0 , 0, 0, 0.1);
+//     border-radius: 50%;
+// }
+
+.flextabs-tabs-name {
+  display: inline-block;
+  width: 103px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding-left: 7px;
+}
+
+.flextabs-tabs-split {
+  width: 1px;
+  height: 31px;
+  border-right: 3px solid #f3f3f3;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left:-3px;
+}
+
+.ro-tab-right-icon {
+  display: flex;
+  justify-content: space-between;
+
+  & > span {
+    margin-left: 8px;
+  }
+
+  &-undash {
+    display: none;
+  }
+}
+
+.tabs-wrapper-line {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 1px;
+  background: rgba(191, 191, 191)
+}
+
+#refresh-icon {
+  transition: transform 0.5s ease; /* 过渡动画 */
+}
+
+#refresh-icon.rotate {
+  transform: rotate(720deg); /* 点击时旋转 2 圈 */
+}

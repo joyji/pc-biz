@@ -1,0 +1,117 @@
+@import "../../../style/index.less";
+
+.@{prefix}-tabspicker{
+  width: 100%;
+  height: 100%;
+  border-radius: 3px;
+  &-header{
+    display: flex;
+    align-items: center;
+    height: 90px;
+    width: 100%;
+    margin-bottom: -1px;
+    user-select: none;
+    overflow: hidden;
+    &-item{
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      padding: 6px 10px;
+      width:240px;
+      &:hover{
+        color: var(--antd-wave-shadow-color);
+      }
+    }
+    &-active{
+      border: 1px solid #c7c7c7;
+      border-top-left-radius: 3px;
+      border-top-right-radius: 3px;
+      border-bottom: none;
+      box-shadow: 0 -2px 2px 0px #ffffff;
+      &:after{
+        position: absolute;
+        content: "";
+        bottom: -1px;
+        left: 0;
+        display: inline-block;
+        width: 100%;
+        height: 2px;
+        background: #FFFFFF;
+      }
+    }
+  }
+  &-tabItem{
+    margin: 0 10px;
+    cursor: pointer;
+  }
+  &-active{
+    color: var(--antd-wave-shadow-color);
+  }
+  &-divider{
+    position: absolute;
+    left: -1px;
+    top: 30%;
+    content: "";
+    display: inline-block;
+    width: 1px;
+    height: 40%;
+    background: #c7c7c7;
+  }
+  &-body{
+    width: 100%;
+    height: auto;
+    padding: 8px;
+    overflow-x: auto;
+    overflow-y: visible;
+    border: 1px solid #c7c7c7;
+    border-radius: 3px;
+    box-shadow: 0 0 2px 0 #ffffff;
+    &-block{
+      color: #7d14ee;
+    }
+    &-true{
+      display:inline-block;
+    }
+    &-false{
+      display: none;
+    }
+  }
+  &-panel{
+    display: flex;
+    align-items: center;
+    position: relative;
+    height: 100%;
+    width: 100%;
+    white-space: nowrap;
+    &-cta{
+      position: relative;
+      height: 100%;
+      margin: auto;
+      overflow: hidden;
+      &-list{
+        position: absolute;
+        height: 100%;
+        transition: all 600ms;
+      }
+    }
+    &-left{
+      position: absolute;
+      font-size: 24px;
+      left: 0;
+    }
+    &-right{
+      position: absolute;
+      font-size: 24px;
+      right: 0;
+    }
+    &-icontrue{
+      color:#7d14ee;
+      cursor: not-allowed !important;
+    }
+    &-iconfalse{
+      color:#c3c3c3;
+    }
+  }
+}
